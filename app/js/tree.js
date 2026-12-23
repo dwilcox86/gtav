@@ -49,7 +49,7 @@ ${pct > 0 && pct < 100 ? `<div class="prog"><i style="width:${pct}%"></i></div>`
     if (id) { const up = x => { for (const p of L.paths) if (p.to === x && !on.has(p)) { on.add(p); if (chain) up(p.from); } }; up(id); L.paths.forEach(p => { if (p.from === id) on.add(p); }); }
     [...svg.children].forEach((el, k) => el.classList.toggle('hot', on.has(L.paths[k])));
   }
-  const fitZoom = () => Math.min(1.15, Math.max(.55, scroll.clientWidth / L.width));
+  const fitZoom = () => Math.min(1.15, Math.max(.74, scroll.clientWidth / L.width));
   function applyZoom() {
     world.style.transform = `scale(${zoom})`; sizer.style.width = L.width * zoom + 'px'; sizer.style.height = L.height * zoom + 90 + 'px'; placeLanes(); drawMini();
     const z = $('zoom-label'); if (z) z.textContent = Math.round(zoom * 100) + '%';
