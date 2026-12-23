@@ -1,0 +1,44 @@
+[
+ {
+  "id": "act1",
+  "number": 1,
+  "name": "Getting started",
+  "subtitle": "To the first heist"
+ },
+ {
+  "id": "act2",
+  "number": 2,
+  "name": "Blaine County",
+  "subtitle": "To the Merryweather heist"
+ },
+ {
+  "id": "act3",
+  "number": 3,
+  "name": "Blitz Play",
+  "subtitle": "Working for the government"
+ },
+ {
+  "id": "act4",
+  "number": 4,
+  "name": "The Paleto Score",
+  "subtitle": "Out of the city"
+ },
+ {
+  "id": "act5",
+  "number": 5,
+  "name": "The Bureau Raid",
+  "subtitle": "Loose ends"
+ },
+ {
+  "id": "act6",
+  "number": 6,
+  "name": "The Big Score",
+  "subtitle": "The last job"
+ },
+ {
+  "id": "act7",
+  "number": 7,
+  "name": "After the story",
+  "subtitle": "Post-game"
+ }
+]

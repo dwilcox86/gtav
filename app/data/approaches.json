@@ -1,0 +1,132 @@
+[
+ {
+  "id": "jewel",
+  "name": "The Jewel Store Job",
+  "decidedAt": "casing-the-jewel-store",
+  "options": [
+   {
+    "id": "loud",
+    "name": "Loud",
+    "summary": "One preparation mission. Fast and noisy."
+   },
+   {
+    "id": "smart",
+    "name": "Smart",
+    "summary": "Two preparation missions. Gas and disguises."
+   }
+  ],
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "merryweather",
+  "name": "The Merryweather Heist",
+  "decidedAt": "scouting-the-port",
+  "options": [
+   {
+    "id": "freighter",
+    "name": "Freighter",
+    "summary": "One preparation mission. More shooting."
+   },
+   {
+    "id": "offshore",
+    "name": "Offshore",
+    "summary": "Two preparation missions. More flying."
+   }
+  ],
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "bureau",
+  "name": "The Bureau Raid",
+  "decidedAt": "architects-plans",
+  "options": [
+   {
+    "id": "fire",
+    "name": "Fire Crew",
+    "summary": "Two preparation tasks."
+   },
+   {
+    "id": "roof",
+    "name": "Roof Entry",
+    "summary": "No further preparation. More shooting."
+   }
+  ],
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "bigscore",
+  "name": "The Big Score",
+  "decidedAt": "planning-the-big-score",
+  "options": [
+   {
+    "id": "subtle",
+    "name": "Subtle",
+    "summary": "Stingers and three Gauntlets."
+   },
+   {
+    "id": "obvious",
+    "name": "Obvious",
+    "summary": "Driller, a train and a getaway car."
+   }
+  ],
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "ending",
+  "name": "The ending",
+  "spoiler": true,
+  "options": [
+   {
+    "id": "a",
+    "name": "Ending A",
+    "summary": "Trevor is lost on this save."
+   },
+   {
+    "id": "b",
+    "name": "Ending B",
+    "summary": "Michael is lost on this save."
+   },
+   {
+    "id": "c",
+    "name": "Ending C",
+    "summary": "Everyone stays playable."
+   }
+  ],
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ }
+]

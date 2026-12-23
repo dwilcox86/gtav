@@ -1,0 +1,331 @@
+[
+ {
+  "id": "gtamaster",
+  "name": "GTA Master: Mission Unlock Guide",
+  "url": "https://gtamaster.com/gta-5/100-percent-walkthrough/walkthrough/",
+  "accessed": "2026-12-23",
+  "status": "read",
+  "note": "Main source for story prerequisites."
+ },
+ {
+  "id": "gtabase-missions",
+  "name": "GTA Base: Main Missions",
+  "url": "https://www.gtabase.com/grand-theft-auto-v/missions/",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "gtabase-strangers",
+  "name": "GTA Base: Strangers & Freaks",
+  "url": "https://www.gtabase.com/grand-theft-auto-v/strangers/",
+  "accessed": "2026-12-23",
+  "status": "partial",
+  "note": "The page read contained only an introduction, no mission list."
+ },
+ {
+  "id": "gtabase-100",
+  "name": "GTA Base: 100% Completion",
+  "url": "https://www.gtabase.com/grand-theft-auto-v/guides/gta-5-100-completion-guide-checklist",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "gtabase-hobbies",
+  "name": "GTA Base: Hobbies and Side Missions",
+  "url": "https://gtabase.com/grand-theft-auto-v/side-missions",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "gtabase-property",
+  "name": "GTA Base: Property Management",
+  "url": "https://www.gtabase.com/side-missions/grand-theft-auto-v/property-management",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "philosoph",
+  "name": "GTA V Immersive Story Guide",
+  "url": "https://philosoph-ish.wixsite.com/philosoph-ish/gta-v-story",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "speedrun-map",
+  "name": "Speedrun.com: GTA V Mission Map",
+  "url": "https://www.speedrun.com/gtav/resources/vf9x0",
+  "accessed": "2026-12-23",
+  "status": "not-readable",
+  "note": "The map is an image that could not be opened, so nothing here relies on it."
+ },
+ {
+  "id": "area-gta",
+  "name": "Area GTA: Mission Flowcharts",
+  "url": "https://www.gta.rdy.jp/gta5/missions.html",
+  "accessed": "2026-12-23",
+  "status": "not-readable",
+  "note": "The site did not respond, so nothing here relies on it."
+ },
+ {
+  "id": "fandom-missions",
+  "name": "GTA Wiki (Fandom): Missions",
+  "url": "https://gta.fandom.com/wiki/Missions_in_GTA_V",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "fandom-sf",
+  "name": "GTA Wiki (Fandom): Strangers and Freaks",
+  "url": "https://gta.fandom.com/wiki/Strangers_and_Freaks",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "fandom-100",
+  "name": "GTA Wiki (Fandom): 100% Completion",
+  "url": "https://gta.fandom.com/wiki/100%25_Completion_in_GTA_V",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "fandom-properties",
+  "name": "GTA Wiki (Fandom): Properties",
+  "url": "https://gta.fandom.com/wiki/Properties_in_GTA_V",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "fandom-tracts",
+  "name": "GTA Wiki (Fandom): Epsilon Tract image page",
+  "url": "https://gta.fandom.com/wiki/File:Epsilon-Tract-Image-5-GTAV.jpg",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "fandom-crew",
+  "name": "GTA Wiki (Fandom): crew list on a character page",
+  "url": "https://gta.fandom.com/wiki/Patricia_Madrazo",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gtawiki-sf",
+  "name": "GTA Wiki: Strangers and Freaks",
+  "url": "https://gta.wiki/w/Strangers_and_Freaks_in_GTA_V",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "gtawiki-missions",
+  "name": "GTA Wiki: Missions",
+  "url": "https://gta.wiki/w/Missions_in_GTA_V",
+  "accessed": "2026-12-23",
+  "status": "partial"
+ },
+ {
+  "id": "gtawiki-pages",
+  "name": "GTA Wiki: family mission pages",
+  "url": "https://gta.wiki/w/Parenting_101",
+  "accessed": "2026-12-23",
+  "status": "read",
+  "note": "Also The_Good_Husband and Doting_Dad on the same site."
+ },
+ {
+  "id": "gtawiki-events",
+  "name": "GTA Wiki: Random Events",
+  "url": "https://gta.wiki/w/Random_Events_in_GTA_V",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "gtawiki-events-2",
+  "name": "GTA Wiki: Random Events (counts)",
+  "url": "https://gta.wiki/w/Random_Events_in_Grand_Theft_Auto_V",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gtawiki-tracts",
+  "name": "GTA Wiki: Epsilon Tract",
+  "url": "https://gta.wiki/w/Epsilon_Tract",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gtawiki-unknowing",
+  "name": "GTA Wiki: Unknowing the Truth",
+  "url": "https://gta.wiki/w/Unknowing_the_Truth",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gtawiki-properties",
+  "name": "GTA Wiki: Properties",
+  "url": "https://gta.wiki/w/Properties_in_GTA_V",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "grandtheftwiki-events",
+  "name": "Grand Theft Wiki: Random Events",
+  "url": "https://www.grandtheftwiki.com/Random_Events",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "powerpyx-gold",
+  "name": "PowerPyx: Gold Medals index",
+  "url": "https://www.powerpyx.com/gta-v-gold-medals-walkthrough-all-missions/",
+  "accessed": "2026-12-23",
+  "status": "read",
+  "note": "Used for the 69-slot numbering, which missions have no medal, and per-mission links. The individual pages were not read."
+ },
+ {
+  "id": "powerpyx-100",
+  "name": "PowerPyx: 100% Checklist",
+  "url": "https://www.powerpyx.com/gta-v-100-completion-checklist-guide/",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "powerpyx-seeking",
+  "name": "PowerPyx: Epsilon mission pages",
+  "url": "https://www.powerpyx.com/gta-v-seeking-the-truth-walkthrough/",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "powerpyx-wiki",
+  "name": "PowerPyx: GTA V guide index",
+  "url": "https://www.powerpyx.com/gta-v-wiki-strategy-guide/",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "sportskeeda-gold",
+  "name": "Sportskeeda: Gold Medal guide",
+  "url": "https://www.sportskeeda.com/gta/gta-5-gold-medal-guide",
+  "accessed": "2026-12-23",
+  "status": "read",
+  "note": "Only source for listed gold objectives. Objectives it does not give are left out and linked."
+ },
+ {
+  "id": "sportskeeda-hobbies",
+  "name": "Sportskeeda: Hobbies for 100%",
+  "url": "https://sportskeeda.com/gta/list-hobbies-pastimes-gta-5-100-completion",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "sportskeeda-enhanced",
+  "name": "Sportskeeda: enhanced version features",
+  "url": "https://www.sportskeeda.com/gta/5-gta-5-features-exclusive-enhanced-pc-versions",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "segmentnext",
+  "name": "SegmentNext: Quests and unlocks",
+  "url": "https://segmentnext.com/gta-5/quests",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "bloxodes-events",
+  "name": "Bloxodes: Random Events",
+  "url": "https://bloxodes.com/gta/wiki/gta-5/random-events",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "bloxodes-events-2",
+  "name": "Bloxodes: Random Events, page 2",
+  "url": "https://bloxodes.com/wiki/gta-5/random-events/page/2",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "bloxodes-hobbies",
+  "name": "Bloxodes: Hobbies and Pastimes",
+  "url": "https://bloxodes.com/gta/wiki/gta-5/hobbies-and-pastimes",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "bloxodes-hobbies-2",
+  "name": "Bloxodes: Hobbies and Pastimes, page 2",
+  "url": "https://bloxodes.com/wiki/gta-5/hobbies-and-pastimes/page/2",
+  "accessed": "2026-12-23",
+  "status": "read"
+ },
+ {
+  "id": "bloxodes-properties",
+  "name": "Bloxodes: Properties",
+  "url": "https://bloxodes.com/wiki/gta-5/properties",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gamesradar-epsilon",
+  "name": "GamesRadar: Kifflom guide",
+  "url": "https://www.gamesradar.com/au/gta-5-kifflom-guide",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gamesradar-100",
+  "name": "GamesRadar: 100% completion",
+  "url": "https://www.gamesradar.com/gta-5-100-completion-guide",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gamerguides-tracts",
+  "name": "Gamer Guides: Epsilon Tracts",
+  "url": "https://www.gamerguides.com/grand-theft-auto-v/guide/collectibles/epsilon-tract",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gtaboss-tracts",
+  "name": "GTA Boss: Epsilon Tracts",
+  "url": "https://www.gtaboss.gg/gta-5/collectibles/epsilon-tracts",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gamepressure-events",
+  "name": "Gamepressure: Random events",
+  "url": "https://www.gamepressure.com/gtav/random-events/z154ec",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "gamepressure-property",
+  "name": "Gamepressure: Property missions",
+  "url": "https://www.gamepressure.com/gtav/property-missions-1/z38d1f",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "consolepulse-events",
+  "name": "ConsolePulse: Random event rewards",
+  "url": "https://consolepulse.com/multiplatform/gta/guides/gta-5-random-events-best-rewards-missables",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "cheatcc",
+  "name": "CheatCC: PS4 unlockables",
+  "url": "https://www.cheatcc.com/articles/grand-theft-auto-5-gta-v-gta-5-unlockables-for-playstation-4-ps4-ps4/",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ },
+ {
+  "id": "playstation-blog",
+  "name": "PlayStation Blog: returning player content",
+  "url": "https://blog.eu.playstation.com/2014/10/28/details-exclusive-content-returning-gtav-players/",
+  "accessed": "2026-12-23",
+  "status": "search-extract"
+ }
+]

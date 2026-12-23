@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>GTA V Mission Flow</title>
+<meta name="description" content="An interactive map of every Story Mode mission in GTA V: what each one needs, and what it opens up.">
+<meta name="theme-color" content="#0F1012">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1012'/%3E%3Cpath d='M16 9v5M16 14H8v5M16 14h8v5' stroke='%23F4F4F2' stroke-width='2' fill='none'/%3E%3Ccircle cx='16' cy='7' r='3.5' fill='%2372FF63'/%3E%3Ccircle cx='8' cy='22' r='3.5' fill='%234FD3FF'/%3E%3Ccircle cx='24' cy='22' r='3.5' fill='%23FF9A3D'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="app" class="app">
+  <header class="top">
+    <h1 class="brand">GTA V <span>Mission Flow</span></h1>
+    <div class="search" role="search">
+      <label class="sr" for="q">Search missions, characters, activities or rewards</label>
+      <span id="q-icon"></span><input id="q" type="search" placeholder="Search missions and rewards" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="results">
+      <div id="results" class="results" role="listbox" hidden></div>
+    </div>
+    <div class="top-actions" id="top-actions"></div>
+  </header>
+  <aside class="side" id="side" aria-label="Companion"></aside>
+  <main class="stage" id="stage">
+    <div class="lanes" id="lanes" aria-hidden="true"></div>
+    <div class="scroll" id="scroll" tabindex="0" aria-label="Mission tree">
+      <div class="sizer" id="sizer"><div class="world" id="world"><svg id="edges" class="edges" aria-hidden="true"></svg><div id="nodes"></div></div></div>
+    </div>
+    <div class="tools" id="tools"></div>
+    <canvas class="mini" id="mini" aria-label="Overview of the whole tree. Click to move there." role="img"></canvas>
+    <p class="empty" id="empty" hidden></p>
+  </main>
+  <section class="panel" id="panel" aria-label="Details" hidden></section>
+  <nav class="tabs" id="tabs" aria-label="Views"></nav>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="tip" id="tip" role="tooltip" hidden></div>
+  <dialog id="dialog" class="dialog"></dialog>
+</div>
+<noscript>This page needs JavaScript to draw the mission tree.</noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

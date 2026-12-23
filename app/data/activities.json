@@ -1,0 +1,4105 @@
+[
+ {
+  "id": "altruist-shootout",
+  "name": "Altruist Camp shootout",
+  "type": "hidden",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A one-off fight at a hilltop commune.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "altruist-4",
+    "text": "Deliver four people from eligible random events to the camp as Trevor"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "$125,000 in five briefcases"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "segmentnext"
+   },
+   {
+    "source": "grandtheftwiki-events"
+   },
+   {
+    "source": "consolepulse-events"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "note": "Never deliver Packie McReary or Taliana Martinez: you lose them as crew.",
+  "order": 217
+ },
+ {
+  "id": "golf",
+  "name": "Golf",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Play nine holes at or under par.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "segmentnext"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 218
+ },
+ {
+  "id": "tennis",
+  "name": "Tennis",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Win a match. Franklin does not play.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "startableBy": [
+   "michael",
+   "trevor"
+  ],
+  "note": "SegmentNext lists tennis as open from the start.",
+  "order": 219
+ },
+ {
+  "id": "darts",
+  "name": "Darts",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Win a game of 301.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "crystal-maze"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "segmentnext"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 220
+ },
+ {
+  "id": "private-dance",
+  "name": "Strip club dance",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "One private dance counts towards 100%.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "adult": true,
+  "order": 221
+ },
+ {
+  "id": "yoga",
+  "name": "Yoga",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Optional sessions at Michael's house and on Mount Chiliad.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "did-somebody-say-yoga"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "startableBy": [
+   "michael"
+  ],
+  "note": "Unavailable after Ending B.",
+  "order": 222
+ },
+ {
+  "id": "hunting",
+  "name": "Hunting",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Hunt and photograph animals for Cletus.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fair-game"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "time",
+    "text": "05:00 to 19:00, from the wilderness trailer"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "segmentnext"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "note": "Unavailable after Ending A.",
+  "order": 223
+ },
+ {
+  "id": "g-shooting-range",
+  "name": "Shooting range",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Six weapon categories at either range. Bronze in all three challenges of each counts.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-ammu-discount",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "segmentnext"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 224
+ },
+ {
+  "id": "sr-handguns",
+  "name": "Handguns",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Bronze or better in all 3 challenges.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-shooting-range",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 225
+ },
+ {
+  "id": "sr-submachine-guns",
+  "name": "Submachine Guns",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Bronze or better in all 3 challenges.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-shooting-range",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 226
+ },
+ {
+  "id": "sr-assault-rifles",
+  "name": "Assault Rifles",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Bronze or better in all 3 challenges.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-shooting-range",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 227
+ },
+ {
+  "id": "sr-shotguns",
+  "name": "Shotguns",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Bronze or better in all 3 challenges.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-shooting-range",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 228
+ },
+ {
+  "id": "sr-light-machine-guns",
+  "name": "Light Machine Guns",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Bronze or better in all 3 challenges.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-shooting-range",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 229
+ },
+ {
+  "id": "sr-heavy",
+  "name": "Heavy",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Bronze or better in all 3 challenges.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-shooting-range",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 230
+ },
+ {
+  "id": "g-street-races",
+  "name": "Street races",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Five night races around the city.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "shift-work"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "time",
+    "text": "20:00 to 05:00"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "gamesradar-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 231
+ },
+ {
+  "id": "st-south-los-santos",
+  "name": "South Los Santos",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "2 laps. Prize $450",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "shift-work"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-street-races",
+  "startableBy": [
+   "franklin"
+  ],
+  "order": 232
+ },
+ {
+  "id": "st-city-circuit",
+  "name": "City Circuit",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "1 lap. Prize $2,250",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "st-south-los-santos"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-street-races",
+  "startableBy": [
+   "franklin"
+  ],
+  "order": 233
+ },
+ {
+  "id": "st-airport",
+  "name": "Airport",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "2 laps. Prize $4,500",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "st-city-circuit"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-street-races",
+  "startableBy": [
+   "franklin"
+  ],
+  "order": 234
+ },
+ {
+  "id": "st-freeway",
+  "name": "Freeway",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "2 laps. Prize $5,625",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "st-airport"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-street-races",
+  "startableBy": [
+   "franklin"
+  ],
+  "order": 235
+ },
+ {
+  "id": "st-vespucci-canals",
+  "name": "Vespucci Canals",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Motorcycles only. Prize $6,750",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "st-freeway"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-street-races",
+  "startableBy": [
+   "franklin"
+  ],
+  "order": 236
+ },
+ {
+  "id": "g-offroad",
+  "name": "Off-road races",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Six races on bikes and trucks. Each opens after a medal in the one before.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "segmentnext"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "isGroup": true,
+  "note": "GamesRadar says these open after Crystal Maze.",
+  "order": 237
+ },
+ {
+  "id": "or-canyon-cliffs",
+  "name": "Canyon Cliffs",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bike or quad",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-offroad",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 238
+ },
+ {
+  "id": "or-ridge-run",
+  "name": "Ridge Run",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Truck or SUV",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "or-canyon-cliffs"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-offroad",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 239
+ },
+ {
+  "id": "or-mineward-spiral",
+  "name": "Mineward Spiral",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bike or quad, 20:00 to 03:00 only",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "or-ridge-run"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-offroad",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 240
+ },
+ {
+  "id": "or-valley-trail",
+  "name": "Valley Trail",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bike or quad",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "or-mineward-spiral"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-offroad",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 241
+ },
+ {
+  "id": "or-lakeside-splash",
+  "name": "Lakeside Splash",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bike or quad",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "or-valley-trail"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-offroad",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 242
+ },
+ {
+  "id": "or-eco-friendly",
+  "name": "Eco Friendly",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Truck or SUV",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "or-lakeside-splash"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-offroad",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 243
+ },
+ {
+  "id": "g-sea-races",
+  "name": "Sea races",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Four jet-ski races.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "hood-safari"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "gamesradar-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 244
+ },
+ {
+  "id": "se-los-santos-port",
+  "name": "Los Santos Port",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Finish third or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "hood-safari"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-sea-races",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 245
+ },
+ {
+  "id": "se-power-station",
+  "name": "Power Station",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Finish third or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "hood-safari"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-sea-races",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 246
+ },
+ {
+  "id": "se-el-gordo",
+  "name": "El Gordo",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Finish third or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "hood-safari"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-sea-races",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 247
+ },
+ {
+  "id": "se-lago-zancudo",
+  "name": "Lago Zancudo",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Finish third or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "hood-safari"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-sea-races",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 248
+ },
+ {
+  "id": "g-triathlon",
+  "name": "Triathlons",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Swim, cycle, run. Finish third or better in each.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "daddys-little-girl"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "isGroup": true,
+  "note": "SegmentNext says these open after Fame or Shame; two other sources say Daddy's Little Girl.",
+  "order": 249
+ },
+ {
+  "id": "tr-vespucci-beach",
+  "name": "Vespucci Beach",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Finish third or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "daddys-little-girl"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-triathlon",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 250
+ },
+ {
+  "id": "tr-alamo-sea",
+  "name": "Alamo Sea",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Finish third or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "tr-vespucci-beach"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-triathlon",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 251
+ },
+ {
+  "id": "tr-coyote-cross-country",
+  "name": "Coyote Cross Country",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "The long one: allow about half an hour. Closed to Michael and Trevor between Minor Turbulence and Monkey Business",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "tr-alamo-sea"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-triathlon",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 252
+ },
+ {
+  "id": "g-flight-school",
+  "name": "Flight School",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Twelve lessons at the airport. Bronze or better in each.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "segmentnext"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "isGroup": true,
+  "note": "SegmentNext limits it to Michael and Franklin. GamesRadar places it slightly later, around the Merryweather preparation.",
+  "order": 253
+ },
+ {
+  "id": "fs-training-take-off",
+  "name": "Training Take Off",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 254
+ },
+ {
+  "id": "fs-runway-landing",
+  "name": "Runway Landing",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 255
+ },
+ {
+  "id": "fs-inverted-flight",
+  "name": "Inverted Flight",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 256
+ },
+ {
+  "id": "fs-knife-flight",
+  "name": "Knife Flight",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 257
+ },
+ {
+  "id": "fs-flat-hatting",
+  "name": "Flat Hatting",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 258
+ },
+ {
+  "id": "fs-touch-down",
+  "name": "Touch Down",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 259
+ },
+ {
+  "id": "fs-loop-the-loop",
+  "name": "Loop the Loop",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 260
+ },
+ {
+  "id": "fs-helicopter-course",
+  "name": "Helicopter Course",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 261
+ },
+ {
+  "id": "fs-helicopter-speed-run",
+  "name": "Helicopter Speed Run",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 262
+ },
+ {
+  "id": "fs-skydiving",
+  "name": "Skydiving",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 263
+ },
+ {
+  "id": "fs-drop-zone",
+  "name": "Drop Zone",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 264
+ },
+ {
+  "id": "fs-earn-your-wings",
+  "name": "Earn Your Wings",
+  "type": "training",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Bronze medal or better.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-flight-school",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "flat": true,
+  "order": 265
+ },
+ {
+  "id": "g-parachuting",
+  "name": "Parachute jumps",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Thirteen jumps in two sets.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "risk-assessment"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 266
+ },
+ {
+  "id": "pj-heli",
+  "name": "Helicopter jumps (7)",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Complete all seven.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "risk-assessment"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-parachuting",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "lockout": {
+   "from": "derailed",
+   "until": "hang-ten",
+   "text": "Runaway Train, one of the seven, is closed between Derailed and Hang Ten."
+  },
+  "order": 267
+ },
+ {
+  "id": "pj-base",
+  "name": "BASE jumps (6)",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Complete all six.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "risk-assessment"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-parachuting",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 268
+ },
+ {
+  "id": "g-stock-cars",
+  "name": "Stock car races",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Five races for liveried cars.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   },
+   {
+    "type": "version",
+    "in": [
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "ron-stock",
+    "text": "Wait for Ron's text about the races"
+   }
+  ],
+  "unlocks": [
+   {
+    "id": "u-stockcar-prizes",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "playstation-blog"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "availableVersions": [
+   "returning"
+  ],
+  "order": 269
+ },
+ {
+  "id": "sc-race-1",
+  "name": "Race 1",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Burger Shot Stallion",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   },
+   {
+    "type": "version",
+    "in": [
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "cheatcc"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-stock-cars",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 270
+ },
+ {
+  "id": "sc-race-2",
+  "name": "Race 2",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Redwood Gauntlet",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "sc-race-1"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "cheatcc"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-stock-cars",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 271
+ },
+ {
+  "id": "sc-race-3",
+  "name": "Race 3",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Pisswasser Dominator",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "sc-race-2"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "cheatcc"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-stock-cars",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 272
+ },
+ {
+  "id": "sc-race-4",
+  "name": "Race 4",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Sprunk Buffalo",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "sc-race-3"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "cheatcc"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-stock-cars",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 273
+ },
+ {
+  "id": "sc-race-5",
+  "name": "Race 5",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Marshall monster truck",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "sc-race-4"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "cheatcc"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-stock-cars",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 274
+ },
+ {
+  "id": "g-stunt-planes",
+  "name": "Stunt plane time trials",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Five trials at Sandy Shores Airfield.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "special",
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "isGroup": true,
+  "availableVersions": [
+   "special",
+   "enhanced",
+   "returning"
+  ],
+  "order": 275
+ },
+ {
+  "id": "sp-1",
+  "name": "Time trial 1",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Set a medal time.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "special",
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-stunt-planes",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 276
+ },
+ {
+  "id": "sp-2",
+  "name": "Time trial 2",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Set a medal time.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "special",
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-stunt-planes",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 277
+ },
+ {
+  "id": "sp-3",
+  "name": "Time trial 3",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Set a medal time.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "special",
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-stunt-planes",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 278
+ },
+ {
+  "id": "sp-4",
+  "name": "Time trial 4",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Set a medal time.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "special",
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-stunt-planes",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 279
+ },
+ {
+  "id": "sp-5",
+  "name": "Time trial 5",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Set a medal time.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "special",
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-stunt-planes",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 280
+ },
+ {
+  "id": "g-bail-bonds",
+  "name": "Bail bonds",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Four bounties for Maude. $10,000 alive, $5,000 dead.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "special-bonds"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 281
+ },
+ {
+  "id": "bb-ralph-ostrowski",
+  "name": "Ralph Ostrowski",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Davis Quartz",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "special-bonds"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-bail-bonds",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 282
+ },
+ {
+  "id": "bb-larry-tupper",
+  "name": "Larry Tupper",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Farm south-west of Sandy Shores",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "bb-ralph-ostrowski"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-bail-bonds",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 283
+ },
+ {
+  "id": "bb-glenn-scoville",
+  "name": "Glenn Scoville",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Mount Chiliad",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "bb-larry-tupper"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-bail-bonds",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 284
+ },
+ {
+  "id": "bb-curtis-weaver",
+  "name": "Curtis Weaver",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Dignity Village",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "bb-glenn-scoville"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-bail-bonds",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 285
+ },
+ {
+  "id": "g-arms-air",
+  "name": "Arms trafficking: air",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Five flights at about $7,000 each, then random jobs.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-hangar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 286
+ },
+ {
+  "id": "aa-air-job-1",
+  "name": "Air job 1",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Low-level drops and bombing runs. About $7,000.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-hangar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-air",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 287
+ },
+ {
+  "id": "aa-air-job-2",
+  "name": "Air job 2",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Low-level drops and bombing runs. About $7,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "aa-air-job-1"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-air",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 288
+ },
+ {
+  "id": "aa-air-job-3",
+  "name": "Air job 3",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Low-level drops and bombing runs. About $7,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "aa-air-job-2"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-air",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 289
+ },
+ {
+  "id": "aa-air-job-4",
+  "name": "Air job 4",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Low-level drops and bombing runs. About $7,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "aa-air-job-3"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-air",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 290
+ },
+ {
+  "id": "aa-air-job-5",
+  "name": "Air job 5",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Low-level drops and bombing runs. About $7,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "aa-air-job-4"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-air",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 291
+ },
+ {
+  "id": "g-arms-ground",
+  "name": "Arms trafficking: ground",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Five desert runs at $5,000 each, then random jobs.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-hangar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 292
+ },
+ {
+  "id": "ag-ground-job-1",
+  "name": "Ground job 1",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Collect the package before a rival. $5,000 and a weapon.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-hangar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-ground",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 293
+ },
+ {
+  "id": "ag-ground-job-2",
+  "name": "Ground job 2",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Collect the package before a rival. $5,000 and a weapon.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "ag-ground-job-1"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-ground",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 294
+ },
+ {
+  "id": "ag-ground-job-3",
+  "name": "Ground job 3",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Collect the package before a rival. $5,000 and a weapon.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "ag-ground-job-2"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-ground",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 295
+ },
+ {
+  "id": "ag-ground-job-4",
+  "name": "Ground job 4",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Collect the package before a rival. $5,000 and a weapon.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "ag-ground-job-3"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-ground",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 296
+ },
+ {
+  "id": "ag-ground-job-5",
+  "name": "Ground job 5",
+  "type": "activity",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Collect the package before a rival. $5,000 and a weapon.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "ag-ground-job-4"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-arms-ground",
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 297
+ },
+ {
+  "id": "g-property-missions",
+  "name": "Property management",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Owners sometimes ask for help. Refusing can lower that week's income.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   },
+   {
+    "source": "gamepressure-property"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 335
+ },
+ {
+  "id": "pm-scrapyard",
+  "name": "Car Scrapyard: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-scrapyard"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-scrapyard",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 336
+ },
+ {
+  "id": "pm-doppler",
+  "name": "Cinema Doppler: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-doppler"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-doppler",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "michael"
+  ],
+  "order": 337
+ },
+ {
+  "id": "pm-cab",
+  "name": "Downtown Cab Co.: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-cab"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-cab",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "franklin"
+  ],
+  "order": 338
+ },
+ {
+  "id": "pm-hookies",
+  "name": "Hookies: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-hookies"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-hookies",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "order": 339
+ },
+ {
+  "id": "pm-pitchers",
+  "name": "Pitchers: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-pitchers"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-pitchers",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 340
+ },
+ {
+  "id": "pm-smoke",
+  "name": "Smoke on the Water: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-smoke"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-smoke",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "franklin"
+  ],
+  "order": 341
+ },
+ {
+  "id": "pm-ten-cent",
+  "name": "Ten Cent Theater: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-ten-cent"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-ten-cent",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "michael"
+  ],
+  "order": 342
+ },
+ {
+  "id": "pm-tequila",
+  "name": "Tequi-la-la: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-tequila"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-tequila",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 343
+ },
+ {
+  "id": "pm-hen-house",
+  "name": "The Hen House: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-hen-house"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-hen-house",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 344
+ },
+ {
+  "id": "pm-tivoli",
+  "name": "Tivoli Cinema: help the manager",
+  "type": "property-mission",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Calls come at random every few in-game days.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-tivoli"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "pm-call-tivoli",
+    "text": "Wait for the manager to phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-property"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-property-missions",
+  "startableBy": [
+   "michael"
+  ],
+  "order": 345
+ },
+ {
+  "id": "g-misc",
+  "name": "Odd jobs for 100%",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Small one-off tasks the official checklist wants.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "order": 346
+ },
+ {
+  "id": "m-store",
+  "name": "Hold up a store",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Any of the 19 shops. Weapon shops, barbers and tattoo parlours do not count.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 347
+ },
+ {
+  "id": "m-cinema",
+  "name": "Visit the cinema",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Watch a film alone.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 348
+ },
+ {
+  "id": "m-vehicle-web",
+  "name": "Buy a vehicle from a website",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "The cheapest is a $500 BMX.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 349
+ },
+ {
+  "id": "m-chop",
+  "name": "Walk Chop and play fetch",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Take him out from Franklin's house.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "chop"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin"
+  ],
+  "ch": "F",
+  "order": 350
+ },
+ {
+  "id": "m-prostitute",
+  "name": "Pick up a prostitute",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Counts once.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "adult": true,
+  "order": 351
+ },
+ {
+  "id": "m-booty-call",
+  "name": "Complete a booty call",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Needs a phone contact first, for example from the strip club or Hitch Lift 2.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "booty-contact",
+    "text": "Have a suitable contact in your phone"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "adult": true,
+  "order": 352
+ },
+ {
+  "id": "m-friend-cinema",
+  "name": "Friend activity: cinema",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Phone a friend and go together.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "friend-available",
+    "text": "Have a friend who accepts the invitation. Protagonists refuse during parts of the story"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 353
+ },
+ {
+  "id": "m-friend-bar",
+  "name": "Friend activity: bar",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Phone a friend and go together.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "friend-available",
+    "text": "Have a friend who accepts the invitation. Protagonists refuse during parts of the story"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 354
+ },
+ {
+  "id": "m-friend-strip",
+  "name": "Friend activity: strip club",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Phone a friend and go together.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "friend-available",
+    "text": "Have a friend who accepts the invitation. Protagonists refuse during parts of the story"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 355
+ },
+ {
+  "id": "m-friend-darts",
+  "name": "Friend activity: darts",
+  "type": "misc",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Phone a friend and go together.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   },
+   {
+    "type": "mission",
+    "id": "crystal-maze"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "friend-available",
+    "text": "Have a friend who accepts the invitation. Protagonists refuse during parts of the story"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtabase-100"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-misc",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 356
+ }
+]

@@ -1,0 +1,497 @@
+[
+ {
+  "id": "packie",
+  "title": "Recruit Packie McReary",
+  "why": "The Getaway Driver random event gives you a strong gunman at a modest cut. Best done before the first heist.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "re-getaway-driver"
+   }
+  ],
+  "target": "re-getaway-driver",
+  "kind": "crew",
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ]
+ },
+ {
+  "id": "simeon",
+  "title": "Visit Simeon before the first heist",
+  "why": "This random event disappears once The Jewel Store Job is done.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "friend-request"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "re-simeon"
+   },
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-jewel-store-job-loud"
+     },
+     {
+      "type": "mission",
+      "id": "the-jewel-store-job-smart"
+     }
+    ]
+   }
+  ],
+  "target": "re-simeon",
+  "kind": "missable",
+  "sources": [
+   {
+    "source": "gtamaster"
+   }
+  ]
+ },
+ {
+  "id": "taliana",
+  "title": "Rescue Taliana Martinez",
+  "why": "Crash Rescue gives you a first-rate driver for a very small cut. Later heists use one.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "re-crash-rescue"
+   }
+  ],
+  "target": "re-crash-rescue",
+  "kind": "crew",
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ]
+ },
+ {
+  "id": "range",
+  "title": "Spend an hour at the shooting range",
+  "why": "It raises shooting skill, earns a weapon discount and counts towards 100%.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "group",
+    "id": "g-shooting-range"
+   }
+  ],
+  "target": "g-shooting-range",
+  "kind": "skill",
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ]
+ },
+ {
+  "id": "bike",
+  "title": "Return the stolen bicycle",
+  "why": "Bike Thief City 1 can lead to a gift of shares worth $100,000.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "friend-request"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "re-bike-thief-1"
+   }
+  ],
+  "target": "re-bike-thief-1",
+  "kind": "money",
+  "sources": [
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "burial",
+  "title": "Look for the Burial event",
+  "why": "Taking her home earns $60,000 later.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "re-burial"
+   }
+  ],
+  "target": "re-burial",
+  "kind": "money",
+  "sources": [
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "flight",
+  "title": "Take a few Flight School lessons",
+  "why": "Flying missions follow, with Minor Turbulence the most demanding.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "group",
+    "id": "g-flight-school"
+   }
+  ],
+  "target": "g-flight-school",
+  "kind": "skill",
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ]
+ },
+ {
+  "id": "triathlon",
+  "title": "Try a triathlon",
+  "why": "They count towards 100% and build stamina.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "daddys-little-girl"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "group",
+    "id": "g-triathlon"
+   }
+  ],
+  "target": "g-triathlon",
+  "kind": "skill",
+  "sources": [
+   {
+    "source": "bloxodes-hobbies"
+   }
+  ]
+ },
+ {
+  "id": "lester-wait",
+  "title": "Hold the other Lester contracts",
+  "why": "They move share prices. After the final heist all three characters have far more to invest. Nothing in the main story waits on them.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "the-hotel-assassination"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-big-score-subtle"
+     },
+     {
+      "type": "mission",
+      "id": "the-big-score-obvious"
+     }
+    ]
+   },
+   {
+    "type": "mission",
+    "id": "the-construction-assassination"
+   }
+  ],
+  "target": "the-multi-target-assassination",
+  "kind": "money",
+  "sources": [
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "lester-go",
+  "title": "Now do Lester's contracts",
+  "why": "You have Big Score money. Buy the tipped stock with every character first, then complete each contract.",
+  "showWhen": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "something-sensible"
+     },
+     {
+      "type": "mission",
+      "id": "the-times-come"
+     },
+     {
+      "type": "mission",
+      "id": "the-third-way"
+     }
+    ]
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "the-construction-assassination"
+   }
+  ],
+  "target": "the-multi-target-assassination",
+  "kind": "money",
+  "sources": [
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "city-errands",
+  "title": "Finish city errands with Michael and Trevor",
+  "why": "After Minor Turbulence they are kept out of Los Santos until Monkey Business.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "caida-libre"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "minor-turbulence"
+   }
+  ],
+  "target": null,
+  "kind": "missable",
+  "sources": [
+   {
+    "source": "gtamaster"
+   }
+  ]
+ },
+ {
+  "id": "michael-errands",
+  "title": "Finish what you can with Michael",
+  "why": "He is out of reach between Bury the Hatchet and Fresh Meat.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "surveying-the-score"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "bury-the-hatchet"
+   }
+  ],
+  "target": null,
+  "kind": "missable",
+  "sources": [
+   {
+    "source": "gtamaster"
+   }
+  ]
+ },
+ {
+  "id": "ending-c",
+  "title": "Think about side content before the ending",
+  "why": "Endings A and B each remove a character. Ending C keeps everything open.",
+  "showWhen": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-big-score-subtle"
+     },
+     {
+      "type": "mission",
+      "id": "the-big-score-obvious"
+     }
+    ]
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "something-sensible"
+     },
+     {
+      "type": "mission",
+      "id": "the-times-come"
+     },
+     {
+      "type": "mission",
+      "id": "the-third-way"
+     }
+    ]
+   }
+  ],
+  "target": "the-third-way",
+  "kind": "missable",
+  "sources": [
+   {
+    "source": "gtamaster"
+   }
+  ]
+ },
+ {
+  "id": "events",
+  "title": "Pick up random events as you go",
+  "why": "Fourteen are needed for 100%, and they are easiest to collect while travelling.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "eventCount",
+    "min": 14
+   }
+  ],
+  "target": "g-events-early",
+  "kind": "completion",
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   }
+  ]
+ },
+ {
+  "id": "letters",
+  "title": "Collect Letter Scraps early",
+  "why": "All fifty are needed for 100%, and nothing blocks you from starting now.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "repossession"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "collectible",
+    "id": "c-letter-scraps",
+    "min": 50
+   }
+  ],
+  "target": "c-letter-scraps",
+  "kind": "collect",
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   }
+  ]
+ },
+ {
+  "id": "spaceship",
+  "title": "Start on the Spaceship Parts",
+  "why": "All fifty are needed for 100%.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "far-out"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "collectible",
+    "id": "c-spaceship-parts",
+    "min": 50
+   }
+  ],
+  "target": "c-spaceship-parts",
+  "kind": "collect",
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   }
+  ]
+ },
+ {
+  "id": "smoke",
+  "title": "Consider Smoke on the Water",
+  "why": "At $204,000 and $9,300 a week it pays for itself in about 22 weeks, the quickest of the businesses with a fixed income.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "mission",
+    "id": "p-smoke"
+   }
+  ],
+  "target": "p-smoke",
+  "kind": "money",
+  "sources": [
+   {
+    "source": "gtabase-missions"
+   }
+  ]
+ },
+ {
+  "id": "parachute",
+  "title": "Work through the parachute jumps",
+  "why": "All thirteen are needed for 100% and for Dom's final mission.",
+  "showWhen": [
+   {
+    "type": "mission",
+    "id": "risk-assessment"
+   }
+  ],
+  "hideWhen": [
+   {
+    "type": "group",
+    "id": "g-parachuting"
+   }
+  ],
+  "target": "g-parachuting",
+  "kind": "completion",
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   }
+  ]
+ }
+]

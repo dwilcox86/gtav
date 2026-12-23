@@ -1,0 +1,171 @@
+[
+ {
+  "id": "crew-packie-mcreary",
+  "name": "Packie McReary",
+  "role": "gunman",
+  "recruitedVia": "re-getaway-driver",
+  "note": "Strong, and cheaper than his skill suggests.",
+  "verificationStatus": "verified",
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ]
+ },
+ {
+  "id": "crew-chef",
+  "name": "Chef",
+  "role": "gunman",
+  "recruitedVia": null,
+  "note": "Sources disagree on when he becomes hireable.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-gustavo-mota",
+  "name": "Gustavo Mota",
+  "role": "gunman",
+  "recruitedVia": null,
+  "note": "Reliable but expensive.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-daryl-johns",
+  "name": "Daryl Johns",
+  "role": "gunman",
+  "recruitedVia": null,
+  "note": "Appears later in the story.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-hugh-welsh",
+  "name": "Hugh Welsh",
+  "role": "gunman",
+  "recruitedVia": null,
+  "note": "Appears later in the story.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-norm-richards",
+  "name": "Norm Richards",
+  "role": "gunman",
+  "recruitedVia": null,
+  "note": "Cheap and risky.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-karl-abolaji",
+  "name": "Karl Abolaji",
+  "role": "gunman",
+  "recruitedVia": null,
+  "note": "Cheap and risky.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-taliana-martinez",
+  "name": "Taliana Martinez",
+  "role": "driver",
+  "recruitedVia": "re-crash-rescue",
+  "note": "Best value of any driver.",
+  "verificationStatus": "verified",
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ]
+ },
+ {
+  "id": "crew-eddie-toh",
+  "name": "Eddie Toh",
+  "role": "driver",
+  "recruitedVia": null,
+  "note": "Reliable.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-karim-denz",
+  "name": "Karim Denz",
+  "role": "driver",
+  "recruitedVia": null,
+  "note": "Cheap and risky.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-paige-harris",
+  "name": "Paige Harris",
+  "role": "hacker",
+  "recruitedVia": null,
+  "note": "Quickest and most reliable.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-christian-feltz",
+  "name": "Christian Feltz",
+  "role": "hacker",
+  "recruitedVia": null,
+  "note": "Reliable but expensive.",
+  "verificationStatus": "uncertain",
+  "sources": [
+   {
+    "source": "fandom-crew"
+   }
+  ]
+ },
+ {
+  "id": "crew-rickie-lukens",
+  "name": "Rickie Lukens",
+  "role": "hacker",
+  "recruitedVia": "friend-request",
+  "note": "Cheap and slow.",
+  "verificationStatus": "verified",
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ]
+ }
+]

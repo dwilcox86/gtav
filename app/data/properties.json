@@ -1,0 +1,939 @@
+[
+ {
+  "id": "g-businesses",
+  "name": "Businesses for sale",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Weekly income, plus the odd call for help. Any five count towards 100%.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   },
+   {
+    "source": "bloxodes-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "countsTowards100": "any 5 businesses",
+  "order": 312
+ },
+ {
+  "id": "p-hen-house",
+  "name": "The Hen House",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Costs $80,000. Pays $920 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "price": 80000,
+  "income": "$920 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 313
+ },
+ {
+  "id": "p-cab",
+  "name": "Downtown Cab Co.",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Costs $200,000. Pays $2,000 a week, and free taxis.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "franklin"
+  ],
+  "price": 200000,
+  "income": "$2,000 a week, and free taxis",
+  "countsTowards100": "any 5 businesses",
+  "order": 314
+ },
+ {
+  "id": "p-smoke",
+  "name": "Smoke on the Water",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Costs $204,000. Pays $9,300 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "franklin"
+  ],
+  "price": 204000,
+  "income": "$9,300 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 315
+ },
+ {
+  "id": "p-scrapyard",
+  "name": "Car Scrapyard",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Costs $275,000. Pays $150 per car destroyed.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "price": 275000,
+  "income": "$150 per car destroyed",
+  "countsTowards100": "any 5 businesses",
+  "order": 316
+ },
+ {
+  "id": "p-ls-customs",
+  "name": "Los Santos Customs",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Costs $349,000. Pays $1,600 a week, and free upgrades there.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "franklin"
+  ],
+  "price": 349000,
+  "income": "$1,600 a week, and free upgrades there",
+  "countsTowards100": "any 5 businesses",
+  "order": 317
+ },
+ {
+  "id": "p-hookies",
+  "name": "Hookies",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Costs $600,000. Pays $4,700 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "price": 600000,
+  "income": "$4,700 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 318
+ },
+ {
+  "id": "p-pitchers",
+  "name": "Pitchers",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Costs $750,000. Pays $7,100 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "price": 750000,
+  "income": "$7,100 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 319
+ },
+ {
+  "id": "p-doppler",
+  "name": "Cinema Doppler",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Costs $10,000,000. Pays $132,200 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "michael"
+  ],
+  "price": 10000000,
+  "income": "$132,200 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 320
+ },
+ {
+  "id": "p-ten-cent",
+  "name": "Ten Cent Theater",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Costs $20,000,000. Pays $264,000 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "michael"
+  ],
+  "price": 20000000,
+  "income": "$264,000 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 321
+ },
+ {
+  "id": "p-tivoli",
+  "name": "Tivoli Cinema",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Costs $30,000,000. Pays $142,300 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "michael"
+  ],
+  "price": 30000000,
+  "income": "$142,300 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 322
+ },
+ {
+  "id": "p-golf-club",
+  "name": "Los Santos Golf Club",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Costs $150,000,000. Pays $264,500 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-businesses",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "price": 150000000,
+  "income": "$264,500 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 323
+ },
+ {
+  "id": "p-hangar",
+  "name": "McKenzie Field Hangar",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Costs $150,000. Opens the arms trafficking jobs.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-arms",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "price": 150000,
+  "income": "arms trafficking work",
+  "countsTowards100": "any 5 businesses",
+  "order": 324
+ },
+ {
+  "id": "p-tequila",
+  "name": "Tequi-la-la",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Costs $2,000,000. Pays $16,500 a week.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "vinewood-souvenirs-willy"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "price": 2000000,
+  "income": "$16,500 a week",
+  "countsTowards100": "any 5 businesses",
+  "order": 325
+ },
+ {
+  "id": "p-sonar",
+  "name": "Sonar Collections Dock",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Costs $250,000. Opens the nuclear waste hunt, and later a stranger mission.",
+  "prerequisites": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-merryweather-heist-freighter"
+     },
+     {
+      "type": "mission",
+      "id": "the-merryweather-heist-offshore"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-waste",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "price": 250000,
+  "income": "$23,000 per barrel of waste",
+  "countsTowards100": "any 5 businesses",
+  "order": 326
+ },
+ {
+  "id": "p-impound",
+  "name": "LSPD Auto Impound",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Costs $150,000. Pays $500 for each car you tow.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-one-last-favor"
+   },
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "price": 150000,
+  "income": "$500 per car towed",
+  "countsTowards100": "any 5 businesses",
+  "order": 327
+ },
+ {
+  "id": "g-storage",
+  "name": "Garages and storage",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Extra vehicle storage. These do not count towards the five properties.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "isGroup": true,
+  "note": "The source gives no unlock mission for storage, so availability here is approximate.",
+  "order": 328
+ },
+ {
+  "id": "p-grove-garage",
+  "name": "Grove Street Garage",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Costs $30,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-storage",
+  "startableBy": [
+   "franklin"
+  ],
+  "price": 30000,
+  "order": 329
+ },
+ {
+  "id": "p-vinewood-garage",
+  "name": "Vinewood Garage",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Costs $30,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-storage",
+  "startableBy": [
+   "michael"
+  ],
+  "price": 30000,
+  "order": 330
+ },
+ {
+  "id": "p-pillbox-garage",
+  "name": "Pillbox Hill Garage",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Costs $30,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-storage",
+  "startableBy": [
+   "trevor"
+  ],
+  "price": 30000,
+  "order": 331
+ },
+ {
+  "id": "p-marina",
+  "name": "Puerto Del Sol Marina",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Costs $75,000.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-storage",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "price": 75000,
+  "order": 332
+ },
+ {
+  "id": "p-helipad",
+  "name": "Vespucci Helipad",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Costs $419,850.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-storage",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "price": 419850,
+  "order": 333
+ },
+ {
+  "id": "p-lsia-hangar",
+  "name": "Los Santos International Hangar",
+  "type": "property",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Costs $1,378,600.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-storage",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "price": 1378600,
+  "order": 334
+ }
+]

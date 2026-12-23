@@ -1,0 +1,7935 @@
+[
+ {
+  "id": "prologue",
+  "name": "Prologue",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "A snowbound job in North Yankton that doubles as the tutorial.",
+  "prerequisites": [],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "noGold": true,
+  "order": 0
+ },
+ {
+  "id": "franklin-and-lamar",
+  "name": "Franklin and Lamar",
+  "type": "story",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Collect two cars for the dealership with Lamar.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "prologue"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-franklin",
+    "when": "immediate"
+   },
+   {
+    "id": "u-stunts",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "philosoph"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-franklin-and-lamar-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 1
+ },
+ {
+  "id": "repossession",
+  "name": "Repossession",
+  "type": "story",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Track down a motorbike whose owner has stopped paying.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-letters",
+    "when": "immediate"
+   },
+   {
+    "id": "u-tonya",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-repossession-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 2
+ },
+ {
+  "id": "complications",
+  "name": "Complications",
+  "type": "story",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Quietly repossess an SUV from a house in Rockford Hills.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "repossession"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-michael",
+    "when": "immediate"
+   },
+   {
+    "id": "u-golf",
+    "when": "immediate"
+   },
+   {
+    "id": "u-tennis",
+    "when": "immediate"
+   },
+   {
+    "id": "u-events-early",
+    "when": "relevant"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-missions"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-complications-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 3
+ },
+ {
+  "id": "father-son",
+  "name": "Father/Son",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "A yacht, a motorway and a family errand that gets out of hand.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-lsc",
+    "when": "immediate"
+   },
+   {
+    "id": "u-epsilon",
+    "when": "action"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gamesradar-epsilon"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-fatherson-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 4
+ },
+ {
+  "id": "chop",
+  "name": "Chop",
+  "type": "story",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Take Lamar's dog along on a chase.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-chop",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-chop-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "note": "GTA Master and GTA Base both treat Pulling Favors as required. The Immersive Story Guide lists Chop before it, so the order may be looser than shown.",
+  "unlockVerification": "single-source",
+  "order": 5
+ },
+ {
+  "id": "marriage-counseling",
+  "name": "Marriage Counseling",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Michael loses his temper with a tennis coach, expensively.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "father-son"
+   },
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Keep damage to the pickup low",
+   "Finish within 5:30",
+   "Get 3 kills from a vehicle"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-marriage-counseling-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 6
+ },
+ {
+  "id": "daddys-little-girl",
+  "name": "Daddy's Little Girl",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "A bike ride with Jimmy turns into a rescue on the water.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "marriage-counseling"
+   },
+   {
+    "type": "mission",
+    "id": "chop"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-triathlon",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Reach top speed on the Seashark",
+   "Stay on the bicycle",
+   "Swim to the boat in under 1:00"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-daddys-little-girl-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 7
+ },
+ {
+  "id": "friend-request",
+  "name": "Friend Request",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Lester needs someone to walk into a tech company looking the part.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "marriage-counseling"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-stocks",
+    "when": "immediate"
+   },
+   {
+    "id": "u-clothes",
+    "when": "immediate"
+   },
+   {
+    "id": "u-rickie",
+    "when": "immediate"
+   },
+   {
+    "id": "u-simeon",
+    "when": "relevant"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 8:30",
+   "Clear the pop-ups within 32 seconds"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-events"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-friend-request-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 8
+ },
+ {
+  "id": "the-long-stretch",
+  "name": "The Long Stretch",
+  "type": "story",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "A deal at a recycling plant goes the way deals usually go.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "chop"
+   },
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "father-son"
+     },
+     {
+      "type": "mission",
+      "id": "friend-request"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "60% accuracy",
+   "10 headshots",
+   "Take little health or armour damage",
+   "Finish within 10:30"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-long-stretch-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "A good moment to visit a shooting range first: it is the first long firefight.",
+  "order": 9
+ },
+ {
+  "id": "the-good-husband",
+  "name": "The Good Husband",
+  "type": "optional-story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Amanda calls from the back of a police car.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friend-request"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "good-husband-call",
+    "text": "Wait for Amanda to phone Michael"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "gtawiki-pages"
+   },
+   {
+    "source": "philosoph"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-good-husband-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 10
+ },
+ {
+  "id": "casing-the-jewel-store",
+  "name": "Casing the Jewel Store",
+  "type": "heist-planning",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Scout a jewellery store and choose how to rob it.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friend-request"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-heist-jewel",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 8:00",
+   "Capture all three security features in one photo"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-casing-the-jewel-store-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "decides": "jewel",
+  "recommendedTiming": "Recruit Packie McReary from the Getaway Driver random event first: he is one of the strongest gunmen for his price.",
+  "unlockVerification": "single-source",
+  "order": 11
+ },
+ {
+  "id": "carbine-rifles",
+  "name": "Carbine Rifles",
+  "type": "heist-prep",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Take tactical weapons from a police van. Loud approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "casing-the-jewel-store"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-carbine-rifles-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "jewel",
+   "option": "loud"
+  },
+  "order": 12
+ },
+ {
+  "id": "bugstars-equipment",
+  "name": "Bugstars Equipment",
+  "type": "heist-prep",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Steal a pest-control van. Smart approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "casing-the-jewel-store"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Steal the van undetected"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-bugstars-equipment-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "jewel",
+   "option": "smart"
+  },
+  "order": 13
+ },
+ {
+  "id": "bz-gas-grenades",
+  "name": "BZ Gas Grenades",
+  "type": "heist-prep",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Intercept a van carrying knockout gas. Smart approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "casing-the-jewel-store"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-bz-gas-grenades-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "jewel",
+   "option": "smart"
+  },
+  "order": 14
+ },
+ {
+  "id": "the-jewel-store-job-loud",
+  "name": "The Jewel Store Job (Loud)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "The first heist, fast and noisy.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "carbine-rifles"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-carbine",
+    "when": "immediate"
+   },
+   {
+    "id": "u-taliana",
+    "when": "action"
+   },
+   {
+    "id": "u-lester",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-jewel-store-job-loud-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "jewel",
+   "option": "loud"
+  },
+  "milestone": true,
+  "unlockVerification": "single-source",
+  "order": 15
+ },
+ {
+  "id": "the-jewel-store-job-smart",
+  "name": "The Jewel Store Job (Smart)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "The first heist, with gas and disguises.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "bugstars-equipment"
+   },
+   {
+    "type": "mission",
+    "id": "bz-gas-grenades"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-carbine",
+    "when": "immediate"
+   },
+   {
+    "id": "u-taliana",
+    "when": "action"
+   },
+   {
+    "id": "u-lester",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Grab the jewels within 50 seconds",
+   "Protect Franklin during the river chase",
+   "Empty all 20 cabinets"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-jewel-store-job-smart-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "jewel",
+   "option": "smart"
+  },
+  "milestone": true,
+  "unlockVerification": "single-source",
+  "order": 16
+ },
+ {
+  "id": "mr-philips",
+  "name": "Mr. Philips",
+  "type": "story",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Meet Trevor on a bad morning.",
+  "prerequisites": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-jewel-store-job-loud"
+     },
+     {
+      "type": "mission",
+      "id": "the-jewel-store-job-smart"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-trevor",
+    "when": "immediate"
+   },
+   {
+    "id": "u-offroad",
+    "when": "immediate"
+   },
+   {
+    "id": "u-bail",
+    "when": "action"
+   },
+   {
+    "id": "u-stockcar",
+    "when": "action"
+   },
+   {
+    "id": "u-events-county",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Kill all the fleeing bikers",
+   "12 headshots",
+   "Finish within 12:00",
+   "Cause $5,000 damage to the trailer",
+   "Kill both riders during the chase"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-mr-philips-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 17
+ },
+ {
+  "id": "trevor-philips-industries",
+  "name": "Trevor Philips Industries",
+  "type": "story",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A business meeting is interrupted.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-rampage",
+    "when": "immediate"
+   },
+   {
+    "id": "u-chef",
+    "when": "relevant"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "32 kills",
+   "Take little damage",
+   "Destroy 6 vehicles",
+   "Finish within 4:30"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-trevor-philips-industries-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 18
+ },
+ {
+  "id": "nervous-ron",
+  "name": "Nervous Ron",
+  "type": "story",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "An airfield raid and a low flight home.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-property",
+    "when": "immediate"
+   },
+   {
+    "id": "u-sandy-airfield",
+    "when": "immediate"
+   },
+   {
+    "id": "u-hangar",
+    "when": "immediate"
+   },
+   {
+    "id": "u-cletus",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "$62,680"
+   }
+  ],
+  "goldMedalObjectives": [
+   "5 headshots",
+   "Finish within 12:30",
+   "Beat Ron in the race",
+   "Fly under 6 bridges",
+   "Kill the bikers while on the wing"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-nervous-ron-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Trevor flies here. Flight School is not open yet, so practise with any light aircraft at the airfield if flying is new to you.",
+  "unlockVerification": "verified",
+  "order": 19
+ },
+ {
+  "id": "crystal-maze",
+  "name": "Crystal Maze",
+  "type": "story",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A one-man assault on a farm.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "trevor-philips-industries"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-darts",
+    "when": "immediate"
+   },
+   {
+    "id": "u-jerrycan",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "10 headshots",
+   "Take little damage",
+   "Kill 2 enemies with one shot",
+   "80% accuracy"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-crystal-maze-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "note": "GamesRadar ties off-road races to this mission; two other sources tie them to Mr. Philips.",
+  "unlockVerification": "verified",
+  "order": 20
+ },
+ {
+  "id": "friends-reunited",
+  "name": "Friends Reunited",
+  "type": "story",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Trevor settles a grudge and heads for the city.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "crystal-maze"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-flight",
+    "when": "immediate"
+   },
+   {
+    "id": "u-all-three",
+    "when": "immediate"
+   },
+   {
+    "id": "u-floyd",
+    "when": "immediate"
+   },
+   {
+    "id": "u-nigel",
+    "when": "immediate"
+   },
+   {
+    "id": "u-events-late",
+    "when": "immediate"
+   },
+   {
+    "id": "u-altruist",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "5 headshots",
+   "Destroy the trailers undetected",
+   "Take little damage",
+   "Blow up all trailers at once"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-friends-reunited-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 21
+ },
+ {
+  "id": "fame-or-shame",
+  "name": "Fame or Shame",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A talent show audition is cut short.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-omega",
+    "when": "immediate"
+   },
+   {
+    "id": "u-assassin",
+    "when": "immediate"
+   },
+   {
+    "id": "u-heist-merry",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Reach top speed in the truck cab",
+   "Stay close during the chase",
+   "Knock out the show coordinator",
+   "Do not unhook the trailer"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "segmentnext"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-fame-or-shame-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 22
+ },
+ {
+  "id": "dead-man-walking",
+  "name": "Dead Man Walking",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "Michael wakes up in the wrong part of a morgue.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fame-or-shame"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "70% accuracy",
+   "14 headshots",
+   "Finish within 9:30",
+   "4 kills using the special ability",
+   "Take little damage"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-dead-man-walking-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 23
+ },
+ {
+  "id": "threes-company",
+  "name": "Three's Company",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "All three work together on a rooftop extraction.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "dead-man-walking"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-ap-pistol",
+    "when": "immediate"
+   },
+   {
+    "id": "u-heavy-sniper",
+    "when": "immediate"
+   },
+   {
+    "id": "u-grass",
+    "when": "immediate"
+   },
+   {
+    "id": "u-partnership",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 7:30",
+   "60% accuracy",
+   "10 headshots"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-threes-company-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 24
+ },
+ {
+  "id": "by-the-book",
+  "name": "By the Book",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "An interrogation paired with a sniper job. Contains a graphic torture scene.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "threes-company"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Never let the heart monitor flatline",
+   "Use every available tool"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-by-the-book-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "contentNote": "Graphic torture scene",
+  "order": 25
+ },
+ {
+  "id": "hood-safari",
+  "name": "Hood Safari",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "franklin",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Trevor invites himself along on a deal in Grove Street.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-long-stretch"
+   },
+   {
+    "type": "mission",
+    "id": "threes-company"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-sea-races",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 7:00",
+   "70% accuracy",
+   "12 headshots"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-hood-safari-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 26
+ },
+ {
+  "id": "did-somebody-say-yoga",
+  "name": "Did Somebody Say Yoga?",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act2",
+  "description": "A breathing exercise, then a very bad drink.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "dead-man-walking"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-yoga",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 15:00",
+   "Do three poses without a fault"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-did-somebody-say-yoga-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 27
+ },
+ {
+  "id": "scouting-the-port",
+  "name": "Scouting the Port",
+  "type": "heist-planning",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A day's dock work as cover for scouting a target.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fame-or-shame"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 20:00",
+   "No container damage",
+   "Take all 3 ship photos",
+   "Cause no disturbance at the docks"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-scouting-the-port-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "decides": "merryweather",
+  "order": 28
+ },
+ {
+  "id": "minisub",
+  "name": "Minisub",
+  "type": "heist-prep",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Borrow a small submarine.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "scouting-the-port"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-minisub-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "note": "Gold objectives for this mission were unnamed in the source, so they are linked rather than listed.",
+  "order": 29
+ },
+ {
+  "id": "cargobob",
+  "name": "Cargobob",
+  "type": "heist-prep",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Steal a heavy-lift helicopter. Offshore approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "scouting-the-port"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-cargobob-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "merryweather",
+   "option": "offshore"
+  },
+  "order": 30
+ },
+ {
+  "id": "the-merryweather-heist-freighter",
+  "name": "The Merryweather Heist (Freighter)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Sink a ship and collect what was on it.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "minisub"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-sonar",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "12 headshots",
+   "80% accuracy",
+   "12 stealth kills",
+   "Find the container within 60 seconds",
+   "Reach the ship's interior undetected"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-merryweather-heist-freighter-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "merryweather",
+   "option": "freighter"
+  },
+  "milestone": true,
+  "unlockVerification": "single-source",
+  "order": 31
+ },
+ {
+  "id": "the-merryweather-heist-offshore",
+  "name": "The Merryweather Heist (Offshore)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Lift the prize from the sea floor.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "minisub"
+   },
+   {
+    "type": "mission",
+    "id": "cargobob"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-sonar",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-merryweather-heist-off-shore-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "merryweather",
+   "option": "offshore"
+  },
+  "milestone": true,
+  "unlockVerification": "single-source",
+  "order": 32
+ },
+ {
+  "id": "the-hotel-assassination",
+  "name": "The Hotel Assassination",
+  "type": "assassination",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Lester's first contract, and the only one the story needs.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fame-or-shame"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-vinewood-home",
+    "when": "immediate"
+   },
+   {
+    "id": "u-stock-tips",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "$9,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-hotel-assassination-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Lester mentions a rival company's stock. You need only this contract now; the other four pay best after the final heist.",
+  "unlockVerification": "verified",
+  "order": 33
+ },
+ {
+  "id": "blitz-briefing",
+  "name": "Blitz Play: the briefing",
+  "type": "heist-planning",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act3",
+  "description": "A meeting sets out what the next job needs.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "threes-company"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "uncertain",
+    "id": "blitz-meeting",
+    "text": "The sources call this the \"Blitz Play intro\" but do not say exactly what triggers it. Tick this once the meeting has happened in your game."
+   }
+  ],
+  "unlocks": [
+   {
+    "id": "u-heist-blitz",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ],
+  "verificationStatus": "uncertain",
+  "noGold": true,
+  "tracked": false,
+  "unlockVerification": "single-source",
+  "order": 34
+ },
+ {
+  "id": "boiler-suits",
+  "name": "Boiler Suits",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Buy matching overalls for the crew.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-briefing"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-boiler-suits-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 35
+ },
+ {
+  "id": "masks",
+  "name": "Masks",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Buy masks from the beach vendor.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-briefing"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-masks-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 36
+ },
+ {
+  "id": "trash-truck",
+  "name": "Trash Truck",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Steal a rubbish truck.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-briefing"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 5:00",
+   "Deliver the truck undamaged",
+   "Reach top speed"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-trash-truck-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 37
+ },
+ {
+  "id": "tow-truck",
+  "name": "Tow Truck",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Steal a tow truck.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-briefing"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 3:00",
+   "Deliver it undamaged",
+   "Reach top speed"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-tow-truck-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 38
+ },
+ {
+  "id": "blitz-getaway",
+  "name": "Getaway Vehicle (Blitz Play)",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Park a fast four-door somewhere quiet, then phone it in.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-briefing"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "noGold": true,
+  "order": 39
+ },
+ {
+  "id": "blitz-play",
+  "name": "Blitz Play",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Stop an armoured truck in broad daylight.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "trash-truck"
+   },
+   {
+    "type": "mission",
+    "id": "tow-truck"
+   },
+   {
+    "type": "mission",
+    "id": "boiler-suits"
+   },
+   {
+    "type": "mission",
+    "id": "masks"
+   },
+   {
+    "type": "mission",
+    "id": "blitz-getaway"
+   },
+   {
+    "type": "mission",
+    "id": "the-hotel-assassination"
+   },
+   {
+    "type": "mission",
+    "id": "did-somebody-say-yoga"
+   },
+   {
+    "type": "mission",
+    "id": "hood-safari"
+   },
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-merryweather-heist-freighter"
+     },
+     {
+      "type": "mission",
+      "id": "the-merryweather-heist-offshore"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-abigail",
+    "when": "action"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Shoot down the helicopter as Trevor",
+   "12 headshots",
+   "60% accuracy",
+   "Switch characters 10 times"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-blitz-play-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "milestone": true,
+  "recommendedTiming": "Several earlier threads converge here. If it will not start, check Hood Safari, the yoga mission, the hotel contract and the Merryweather heist.",
+  "unlockVerification": "single-source",
+  "order": 40
+ },
+ {
+  "id": "i-fought-the-law",
+  "name": "I Fought the Law...",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Race a pair of supercars into the hands of the law.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-play"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-lsc-final",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Win the first race",
+   "Win the second race",
+   "Follow Trevor through the tunnel",
+   "Finish within 12:00",
+   "Use the special ability during a race"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-i-fought-the-law-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 41
+ },
+ {
+  "id": "eye-in-the-sky",
+  "name": "Eye in the Sky",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "franklin",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Find a rare car from the air.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "i-fought-the-law"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Deliver the car undamaged",
+   "Overhear 3 conversations",
+   "Find the target on the first scan"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-eye-in-the-sky-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Trevor flies a helicopter here; Flight School helps.",
+  "order": 42
+ },
+ {
+  "id": "mr-richards",
+  "name": "Mr. Richards",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act3",
+  "description": "Michael gets a foot in the door of the film business.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-play"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-backlot",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 10:00",
+   "3 stealth kills",
+   "Take no damage in the fist fight",
+   "Land the helicopter undamaged"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-mr-richards-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 43
+ },
+ {
+  "id": "caida-libre",
+  "name": "Caida Libre",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act3",
+  "description": "Bring down a plane and recover what it carried.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "eye-in-the-sky"
+   },
+   {
+    "type": "mission",
+    "id": "mr-richards"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Reach top speed on the dirt bike",
+   "Stay on the bike during the chase",
+   "Down the plane in 3 shots",
+   "Finish within 9:45"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-caida-libre-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Soon after this, Michael and Trevor are kept out of the city for a while. Finish city errands with them first.",
+  "order": 44
+ },
+ {
+  "id": "deep-inside",
+  "name": "Deep Inside",
+  "type": "story",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act3",
+  "description": "Steal a spy car from a film set.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "caida-libre"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-jb700",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Keep damage to the car low",
+   "Reach top speed",
+   "Knock out the actor quietly",
+   "Use the ejector seat within 10 seconds",
+   "Run over the actor while escaping"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-deep-inside-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 45
+ },
+ {
+  "id": "minor-turbulence",
+  "name": "Minor Turbulence",
+  "type": "story",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Take a plane while it is still in the air.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "caida-libre"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-parachute",
+    "when": "immediate"
+   },
+   {
+    "id": "u-homing",
+    "when": "immediate"
+   },
+   {
+    "id": "u-dom",
+    "when": "immediate"
+   },
+   {
+    "id": "u-minutemen",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "80% accuracy",
+   "Leave the cargo plane in the 4x4"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-minor-turbulence-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "The hardest flying so far: complete a few Flight School lessons beforehand.",
+  "unlockVerification": "verified",
+  "order": 46
+ },
+ {
+  "id": "paleto-score-setup",
+  "name": "Paleto Score Setup",
+  "type": "heist-planning",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Test how a small town's police respond to an alarm.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "minor-turbulence"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-heist-paleto",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Drive to the bank within 3:30",
+   "Win the race back to the lab"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-paleto-score-setup-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 47
+ },
+ {
+  "id": "predator",
+  "name": "Predator",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Hunt from a helicopter with a thermal scope.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paleto-score-setup"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-demons-f",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-predator-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 48
+ },
+ {
+  "id": "military-hardware",
+  "name": "Military Hardware",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Ambush an army convoy for heavy equipment.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paleto-score-setup"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-pdw",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-military-hardware-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "note": "The gold objectives in the source were merged with another mission, so they are linked rather than listed.",
+  "unlockVerification": "single-source",
+  "order": 49
+ },
+ {
+  "id": "the-paleto-score",
+  "name": "The Paleto Score",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "A bank job in heavy armour. Only one approach.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "military-hardware"
+   },
+   {
+    "type": "mission",
+    "id": "predator"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-daryl",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Fire over 4,000 bullets",
+   "50% accuracy",
+   "Finish within 16:00",
+   "Cause $1,000,000 damage in the town"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-paleto-score-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "milestone": true,
+  "note": "GTA Master links Chef's availability to this heist, after a phone call.",
+  "unlockVerification": "single-source",
+  "order": 50
+ },
+ {
+  "id": "derailed",
+  "name": "Derailed",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Board a moving freight train.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-paleto-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 11:30",
+   "Reach top speed on the bike",
+   "Land on the train with the first jump"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-derailed-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "note": "These objectives came from the end of a run-on list in the source; check the linked page.",
+  "order": 51
+ },
+ {
+  "id": "monkey-business",
+  "name": "Monkey Business",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "An underwater route into a research lab.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "derailed"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-return-city",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Stun 8 enemies",
+   "15 headshots",
+   "70% accuracy",
+   "Finish within 13:30"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-monkey-business-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 52
+ },
+ {
+  "id": "hang-ten",
+  "name": "Hang Ten",
+  "type": "story",
+  "lane": "trevor",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Trevor needs somewhere new to live.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "monkey-business"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-unicorn",
+    "when": "immediate"
+   },
+   {
+    "id": "u-josh",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 4:00"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-hang-ten-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 53
+ },
+ {
+  "id": "surveying-the-score",
+  "name": "Surveying the Score",
+  "type": "heist-planning",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act5",
+  "description": "Follow the gold to see how it moves.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "hang-ten"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Follow the vans without a distance warning",
+   "Find the construction hole within 20 seconds",
+   "Fly under the bridge while following",
+   "Fly through the tunnel while following",
+   "Finish within 11:00"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-surveying-the-score-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 54
+ },
+ {
+  "id": "bury-the-hatchet",
+  "name": "Bury the Hatchet",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act5",
+  "description": "An old lie comes to light in North Yankton.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "deep-inside"
+   },
+   {
+    "type": "mission",
+    "id": "surveying-the-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 11:00",
+   "20 headshots",
+   "80% accuracy"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-bury-the-hatchet-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 55
+ },
+ {
+  "id": "pack-man",
+  "name": "Pack Man",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "franklin",
+   "trevor"
+  ],
+  "act": "act5",
+  "description": "Deliver a trailer full of cars across the state.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "bury-the-hatchet"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 12:00",
+   "Keep damage to the spy car low",
+   "Stop three police cars with spikes"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-pack-man-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 56
+ },
+ {
+  "id": "fresh-meat",
+  "name": "Fresh Meat",
+  "type": "story",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act5",
+  "description": "Someone needs rescuing from an abattoir.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pack-man"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-michael-back",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Switch character no more than 3 times",
+   "70% accuracy",
+   "10 headshots",
+   "Complete the rescue within 3:30",
+   "Do not set a map waypoint"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-fresh-meat-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 57
+ },
+ {
+  "id": "the-ballad-of-rocco",
+  "name": "The Ballad of Rocco",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act5",
+  "description": "A studio dispute is resolved the direct way.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fresh-meat"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 3:00"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-ballad-of-rocco-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 58
+ },
+ {
+  "id": "cleaning-out-the-bureau",
+  "name": "Cleaning out the Bureau",
+  "type": "heist-planning",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act5",
+  "description": "Follow a janitor home and borrow his job.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fresh-meat"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Check every number plate",
+   "Follow him without being spotted",
+   "Finish within 9:00"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-cleaning-out-the-bureau-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 59
+ },
+ {
+  "id": "reuniting-the-family",
+  "name": "Reuniting the Family",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act5",
+  "description": "Michael tries to put his household back together.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "cleaning-out-the-bureau"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-demons-t",
+    "when": "immediate"
+   },
+   {
+    "id": "u-tennis-court",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 10:30"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-reuniting-the-family-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "verified",
+  "order": 60
+ },
+ {
+  "id": "architects-plans",
+  "name": "Architect's Plans",
+  "type": "heist-planning",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act5",
+  "description": "Take blueprints from a building site and choose an approach.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "cleaning-out-the-bureau"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-heist-bureau",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Leave the site within 45 seconds"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-architects-plans-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "decides": "bureau",
+  "unlockVerification": "single-source",
+  "order": 61
+ },
+ {
+  "id": "fire-truck",
+  "name": "Fire Truck",
+  "type": "heist-prep",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act5",
+  "description": "Steal a fire engine. Fire Crew approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "architects-plans"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-fire-truck-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bureau",
+   "option": "fire"
+  },
+  "order": 62
+ },
+ {
+  "id": "bureau-getaway",
+  "name": "Getaway Vehicle (Bureau Raid)",
+  "type": "heist-prep",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act5",
+  "description": "Hide a fast car. Fire Crew approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "architects-plans"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bureau",
+   "option": "fire"
+  },
+  "noGold": true,
+  "order": 63
+ },
+ {
+  "id": "the-bureau-raid-fire",
+  "name": "The Bureau Raid (Fire Crew)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act5",
+  "description": "Walk in as a janitor, leave as a firefighter.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fire-truck"
+   },
+   {
+    "type": "mission",
+    "id": "bureau-getaway"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "$149,392 to $242,346, Franklin only"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-bureau-raid-fire-crew-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "milestone": true,
+  "approach": {
+   "group": "bureau",
+   "option": "fire"
+  },
+  "order": 64
+ },
+ {
+  "id": "the-bureau-raid-roof",
+  "name": "The Bureau Raid (Roof Entry)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act5",
+  "description": "Arrive from above.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "architects-plans"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "$149,392 to $242,346, Franklin only"
+   }
+  ],
+  "goldMedalObjectives": [
+   "Kill no civilians",
+   "20 headshots",
+   "70% accuracy",
+   "Land on the main roof section",
+   "Hack the system within 45 seconds",
+   "Finish within 19:00"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-bureau-raid-roof-entry-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "milestone": true,
+  "approach": {
+   "group": "bureau",
+   "option": "roof"
+  },
+  "order": 65
+ },
+ {
+  "id": "the-wrap-up",
+  "name": "The Wrap Up",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act5",
+  "description": "A meeting at the Kortz Center attracts everybody.",
+  "prerequisites": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-bureau-raid-fire"
+     },
+     {
+      "type": "mission",
+      "id": "the-bureau-raid-roof"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 7:00",
+   "18 headshots",
+   "Shoot down the pursuing helicopter"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-wrap-up-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 66
+ },
+ {
+  "id": "legal-trouble",
+  "name": "Legal Trouble",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act5",
+  "description": "Chase a lawyer and a film reel to the airport.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-ballad-of-rocco"
+   },
+   {
+    "type": "mission",
+    "id": "reuniting-the-family"
+   },
+   {
+    "type": "mission",
+    "id": "architects-plans"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 5:30",
+   "Reach top speed in any car",
+   "Lose the wanted level within 2:00",
+   "Watch the news camera for 15 seconds"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-legal-trouble-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 67
+ },
+ {
+  "id": "lamar-down",
+  "name": "Lamar Down",
+  "type": "story",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act5",
+  "description": "Lamar is in trouble at a sawmill.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-wrap-up"
+   },
+   {
+    "type": "mission",
+    "id": "reuniting-the-family"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "18 headshots",
+   "70% accuracy",
+   "Get a kill with all three characters",
+   "Finish within 13:30"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-lamar-down-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "order": 68
+ },
+ {
+  "id": "meltdown",
+  "name": "Meltdown",
+  "type": "story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act5",
+  "description": "A film premiere, then a dash home.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "legal-trouble"
+   },
+   {
+    "type": "mission",
+    "id": "lamar-down"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-parenting",
+    "when": "action"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-meltdown-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "unlockVerification": "single-source",
+  "order": 69
+ },
+ {
+  "id": "doting-dad",
+  "name": "Doting Dad",
+  "type": "optional-story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act5",
+  "description": "Tracey thinks she is being followed.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "reuniting-the-family"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "gtawiki-pages"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "noGold": true,
+  "order": 70
+ },
+ {
+  "id": "parenting-101",
+  "name": "Parenting 101",
+  "type": "optional-story",
+  "lane": "michael",
+  "characters": [
+   "michael"
+  ],
+  "act": "act5",
+  "description": "Jimmy has been taken. Go yourself, or pay.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "meltdown"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "parenting-call",
+    "text": "Wait for Jimmy to phone Michael"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "gtawiki-pages"
+   },
+   {
+    "source": "philosoph"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "noGold": true,
+  "note": "Refusing means paying a $9,500 ransom. The sources do not say whether that locks the mission out.",
+  "order": 71
+ },
+ {
+  "id": "planning-the-big-score",
+  "name": "Planning the Big Score",
+  "type": "heist-planning",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Choose an approach and a crew for the last job.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "meltdown"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-heist-big",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "decides": "bigscore",
+  "noGold": true,
+  "recommendedTiming": "Hire well: this take is large enough that a weak crew member costs real money.",
+  "unlockVerification": "single-source",
+  "order": 72
+ },
+ {
+  "id": "stingers",
+  "name": "Stingers",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Steal police spike strips. Subtle approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "planning-the-big-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-stingers-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bigscore",
+   "option": "subtle"
+  },
+  "order": 73
+ },
+ {
+  "id": "gauntlet-pillbox-hill",
+  "name": "Gauntlet (Pillbox Hill)",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Steal and modify one of three muscle cars, this one from Pillbox Hill. Subtle approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "planning-the-big-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-gauntlet-pillbox-hill-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bigscore",
+   "option": "subtle"
+  },
+  "order": 74
+ },
+ {
+  "id": "gauntlet-rockford-hills",
+  "name": "Gauntlet (Rockford Hills)",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Steal and modify one of three muscle cars, this one from Rockford Hills. Subtle approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "planning-the-big-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-gauntlet-rockford-hills-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bigscore",
+   "option": "subtle"
+  },
+  "order": 75
+ },
+ {
+  "id": "gauntlet-mission-row",
+  "name": "Gauntlet (Mission Row)",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Steal and modify one of three muscle cars, this one from Mission Row. Subtle approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "planning-the-big-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-gauntlet-mission-row-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bigscore",
+   "option": "subtle"
+  },
+  "order": 76
+ },
+ {
+  "id": "driller",
+  "name": "Driller",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Steal a tunnelling machine. Obvious approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "planning-the-big-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-driller-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bigscore",
+   "option": "obvious"
+  },
+  "order": 77
+ },
+ {
+  "id": "sidetracked",
+  "name": "Sidetracked",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Steal a train. Obvious approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "planning-the-big-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-sidetracked-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bigscore",
+   "option": "obvious"
+  },
+  "order": 78
+ },
+ {
+  "id": "bigscore-getaway",
+  "name": "Getaway Vehicle (Big Score)",
+  "type": "heist-prep",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Hide an off-road getaway car. Obvious approach only.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "planning-the-big-score"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "bigscore",
+   "option": "obvious"
+  },
+  "noGold": true,
+  "order": 79
+ },
+ {
+  "id": "the-big-score-subtle",
+  "name": "The Big Score (Subtle)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Take the gold by pretending to be somebody else.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "stingers"
+   },
+   {
+    "type": "mission",
+    "id": "gauntlet-pillbox-hill"
+   },
+   {
+    "type": "mission",
+    "id": "gauntlet-rockford-hills"
+   },
+   {
+    "type": "mission",
+    "id": "gauntlet-mission-row"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-adv-rifle",
+    "when": "immediate"
+   },
+   {
+    "id": "u-ending",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-big-score-subtle-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "milestone": true,
+  "approach": {
+   "group": "bigscore",
+   "option": "subtle"
+  },
+  "unlockVerification": "single-source",
+  "order": 80
+ },
+ {
+  "id": "the-big-score-obvious",
+  "name": "The Big Score (Obvious)",
+  "type": "heist",
+  "lane": "multi",
+  "characters": [
+   "michael",
+   "franklin",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Take the gold by digging for it.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "driller"
+   },
+   {
+    "type": "mission",
+    "id": "sidetracked"
+   },
+   {
+    "type": "mission",
+    "id": "bigscore-getaway"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-adv-rifle",
+    "when": "immediate"
+   },
+   {
+    "id": "u-ending",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "20 headshots",
+   "Finish within 16:00",
+   "Drop the gold on the train within 30 seconds",
+   "60% accuracy"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-big-score-obvious-approach-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "milestone": true,
+  "approach": {
+   "group": "bigscore",
+   "option": "obvious"
+  },
+  "unlockVerification": "single-source",
+  "order": 81
+ },
+ {
+  "id": "something-sensible",
+  "name": "Something Sensible",
+  "type": "ending",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act6",
+  "description": "Ending A. Franklin acts against Trevor.",
+  "prerequisites": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-big-score-subtle"
+     },
+     {
+      "type": "mission",
+      "id": "the-big-score-obvious"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "Big Score payout for Michael and Franklin"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-something-sensible-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "ending",
+   "option": "a"
+  },
+  "milestone": true,
+  "consequence": "Trevor is no longer playable. His remaining side content, including hunting, is lost on this save.",
+  "order": 82
+ },
+ {
+  "id": "the-times-come",
+  "name": "The Time's Come",
+  "type": "ending",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act6",
+  "description": "Ending B. Franklin acts against Michael.",
+  "prerequisites": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-big-score-subtle"
+     },
+     {
+      "type": "mission",
+      "id": "the-big-score-obvious"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-mrs-philips",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "Big Score payout for Trevor and Franklin"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-times-come-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "ending",
+   "option": "b"
+  },
+  "milestone": true,
+  "consequence": "Michael is no longer playable. His remaining side content, including Epsilon and yoga, is lost on this save.",
+  "unlockVerification": "verified",
+  "order": 83
+ },
+ {
+  "id": "the-third-way",
+  "name": "The Third Way",
+  "type": "ending",
+  "lane": "franklin",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act6",
+  "description": "Ending C, called Deathwish in the choice. All three survive.",
+  "prerequisites": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-big-score-subtle"
+     },
+     {
+      "type": "mission",
+      "id": "the-big-score-obvious"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-mrs-philips",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [
+   {
+    "type": "money",
+    "text": "Big Score payout for all three"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "fandom-missions"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-third-way-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "approach": {
+   "group": "ending",
+   "option": "c"
+  },
+  "milestone": true,
+  "recommendedTiming": "The only ending that keeps every character's side content available.",
+  "unlockVerification": "verified",
+  "order": 84
+ },
+ {
+  "id": "the-multi-target-assassination",
+  "name": "The Multi Target Assassination",
+  "type": "assassination",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act3",
+  "description": "Four targets, one after another.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-hotel-assassination"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-multi-target-assassination-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Optional for the story. Consider waiting until all three hold Big Score money, then buying the tipped stock with everyone before you start.",
+  "side": true,
+  "order": 85
+ },
+ {
+  "id": "the-vice-assassination",
+  "name": "The Vice Assassination",
+  "type": "assassination",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act3",
+  "description": "A tech executive with a predictable habit.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-multi-target-assassination"
+   },
+   {
+    "type": "mission",
+    "id": "i-fought-the-law"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-vice-assassination-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Optional for the story. Consider waiting until all three hold Big Score money, then buying the tipped stock with everyone before you start.",
+  "side": true,
+  "order": 86
+ },
+ {
+  "id": "the-bus-assassination",
+  "name": "The Bus Assassination",
+  "type": "assassination",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act3",
+  "description": "Drive a bus until the target boards.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-vice-assassination"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-bus-assassination-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Optional for the story. Consider waiting until all three hold Big Score money, then buying the tipped stock with everyone before you start.",
+  "side": true,
+  "order": 87
+ },
+ {
+  "id": "the-construction-assassination",
+  "name": "The Construction Assassination",
+  "type": "assassination",
+  "lane": "franklin",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act4",
+  "description": "A target at the top of an unfinished tower.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-bus-assassination"
+   },
+   {
+    "type": "mission",
+    "id": "minor-turbulence"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "gtabase-missions"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-construction-assassination-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "recommendedTiming": "Optional for the story. Consider waiting until all three hold Big Score money, then buying the tipped stock with everyone before you start.",
+  "side": true,
+  "order": 88
+ },
+ {
+  "id": "pulling-favors",
+  "name": "Pulling Favors",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Tow a car for Tonya. This side mission is also required for the main story to continue.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "repossession"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-street-races",
+    "when": "action"
+   },
+   {
+    "id": "u-beverly",
+    "when": "immediate"
+   },
+   {
+    "id": "u-events-early",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 5:00",
+   "Keep the vehicle hooked until delivery"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-pulling-favors-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Tonya",
+  "noGold": false,
+  "storyRequired": true,
+  "order": 89
+ },
+ {
+  "id": "pulling-another-favor",
+  "name": "Pulling Another Favor",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Tow a broken-down or illegally parked vehicle for Tonya.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 5:30",
+   "Keep the vehicle hooked until delivery"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-pulling-another-favor-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Tonya",
+  "noGold": false,
+  "order": 90
+ },
+ {
+  "id": "pulling-favors-again",
+  "name": "Pulling Favors Again",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Tow a broken-down or illegally parked vehicle for Tonya.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-another-favor"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 7:00",
+   "Keep the vehicle hooked until delivery"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-pulling-favors-again-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Tonya",
+  "noGold": false,
+  "order": 91
+ },
+ {
+  "id": "still-pulling-favors",
+  "name": "Still Pulling Favors",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Tow a broken-down or illegally parked vehicle for Tonya.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors-again"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 6:00",
+   "Keep the vehicle hooked until delivery"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-still-pulling-favors-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Tonya",
+  "noGold": false,
+  "order": 92
+ },
+ {
+  "id": "pulling-one-last-favor",
+  "name": "Pulling One Last Favor",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Tow a broken-down or illegally parked vehicle for Tonya.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "still-pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-impound",
+    "when": "action"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 5:00",
+   "Keep the vehicle hooked until delivery"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-pulling-one-last-favor-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Tonya",
+  "noGold": false,
+  "order": 93
+ },
+ {
+  "id": "shift-work",
+  "name": "Shift Work",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Hao offers a first taste of street racing.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-street-races",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "bloxodes-hobbies"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-shift-work-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Hao",
+  "noGold": false,
+  "order": 94
+ },
+ {
+  "id": "paparazzo",
+  "name": "Paparazzo",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Drive for a photographer in pursuit of a star.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-wildlife",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-paparazzo-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Beverly",
+  "noGold": false,
+  "order": 95
+ },
+ {
+  "id": "paparazzo-the-sex-tape",
+  "name": "Paparazzo - The Sex Tape",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Beverly is after a more valuable shot.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paparazzo"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Jump into the pool while following Beverly",
+   "Film the target's face clearly during the chase"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-paparazzo-the-s-tape-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Beverly",
+  "noGold": false,
+  "order": 96
+ },
+ {
+  "id": "paparazzo-the-partnership",
+  "name": "Paparazzo - The Partnership",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "A conversation about money owed.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paparazzo-the-sex-tape"
+   },
+   {
+    "type": "mission",
+    "id": "threes-company"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Beverly",
+  "noGold": true,
+  "order": 97
+ },
+ {
+  "id": "paparazzo-the-meltdown",
+  "name": "Paparazzo - The Meltdown",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Photograph a police chase.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paparazzo-the-partnership"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Stay close throughout the chase",
+   "Photograph her once she is in handcuffs"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-paparazzo-the-meltdown-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Beverly",
+  "noGold": false,
+  "order": 98
+ },
+ {
+  "id": "paparazzo-the-highness",
+  "name": "Paparazzo - The Highness",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Photograph a royal visitor.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paparazzo-the-partnership"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Take the photo undetected",
+   "Capture the deal itself"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-paparazzo-the-highness-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Beverly",
+  "noGold": false,
+  "order": 99
+ },
+ {
+  "id": "paparazzo-reality-check",
+  "name": "Paparazzo - Reality Check",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Beverly has moved into television.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paparazzo-the-meltdown"
+   },
+   {
+    "type": "mission",
+    "id": "paparazzo-the-highness"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Deal with Beverly and his crew in one shot"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-paparazzo-the-reality-check-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Beverly",
+  "noGold": false,
+  "order": 100
+ },
+ {
+  "id": "grass-roots-michael",
+  "name": "Grass Roots - Michael",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "A petition, a sample and a strong reaction.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   },
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Take little damage",
+   "Kill 7 aliens in 10 seconds"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-grass-roots-michael-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Barry",
+  "noGold": false,
+  "order": 101
+ },
+ {
+  "id": "grass-roots-trevor",
+  "name": "Grass Roots - Trevor",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Same petition, different hallucination.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "threes-company"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Destroy 4 vans before they release clowns",
+   "Kill 6 clowns while they dance"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-grass-roots-trevor-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Barry",
+  "noGold": false,
+  "order": 102
+ },
+ {
+  "id": "grass-roots-franklin",
+  "name": "Grass Roots - Franklin",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Barry asks for a favour.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "threes-company"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Barry",
+  "noGold": true,
+  "order": 103
+ },
+ {
+  "id": "grass-roots-the-pickup",
+  "name": "Grass Roots - The Pickup",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Collect the first stash.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "grass-roots-franklin"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Finish within 2:45",
+   "Avoid a wanted level"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-grass-roots-the-pickup-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Barry",
+  "noGold": false,
+  "order": 104
+ },
+ {
+  "id": "grass-roots-the-drag",
+  "name": "Grass Roots - The Drag",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Tow the second stash.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "grass-roots-franklin"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Keep the car hooked until delivery",
+   "Finish within 1:30"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-grass-roots-the-drag-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Barry",
+  "noGold": false,
+  "order": 105
+ },
+ {
+  "id": "grass-roots-the-smoke-in",
+  "name": "Grass Roots - The Smoke-In",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Deliver the news about the rally.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "grass-roots-the-pickup"
+   },
+   {
+    "type": "mission",
+    "id": "grass-roots-the-drag"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Barry",
+  "noGold": true,
+  "order": 106
+ },
+ {
+  "id": "exercising-demons-michael",
+  "name": "Exercising Demons - Michael",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "A competitive runner needs an opponent.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   },
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Win without taking shortcuts"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-exercising-demons-michael-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Mary-Ann",
+  "noGold": false,
+  "order": 107
+ },
+ {
+  "id": "exercising-demons-franklin",
+  "name": "Exercising Demons - Franklin",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act4",
+  "description": "A triathlete needs an opponent.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "predator"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Win without taking shortcuts"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-exercising-demons-franklin-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Mary-Ann",
+  "noGold": false,
+  "order": 108
+ },
+ {
+  "id": "exercising-demons-trevor",
+  "name": "Exercising Demons - Trevor",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act5",
+  "description": "A cyclist needs an opponent.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "reuniting-the-family"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Do not ride into her",
+   "Win within 1:42"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-exercising-demons-trevor-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Mary-Ann",
+  "noGold": false,
+  "order": 109
+ },
+ {
+  "id": "risk-assessment",
+  "name": "Risk Assessment",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act4",
+  "description": "Meet a man with no sense of danger.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "minor-turbulence"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-parachuting",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Fall for 7 seconds before opening the parachute",
+   "2 seconds of air on the bike",
+   "Beat Dom down the mountain"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-risk-assessment-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Dom",
+  "noGold": false,
+  "order": 110
+ },
+ {
+  "id": "liquidity-risk",
+  "name": "Liquidity Risk",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act4",
+  "description": "Jump a quad bike out of an aircraft.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "risk-assessment"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Survive a water landing without a parachute",
+   "8 flips on the quad"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-liquidity-risk-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Dom",
+  "noGold": false,
+  "order": 111
+ },
+ {
+  "id": "targeted-risk",
+  "name": "Targeted Risk",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act4",
+  "description": "Land on something that is moving.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "liquidity-risk"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Fall for 8 seconds before opening the parachute",
+   "Land on the back of the truck"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-targeted-risk-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Dom",
+  "noGold": false,
+  "order": 112
+ },
+ {
+  "id": "uncalculated-risk",
+  "name": "Uncalculated Risk",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act4",
+  "description": "Dom's last jump. Needs every parachute jump done first.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "targeted-risk"
+   },
+   {
+    "type": "group",
+    "id": "g-parachuting"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Follow Dom over the edge and survive"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-uncalculated-risk-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Dom",
+  "note": "GTA Wiki says all parachute jumps are needed as well as Targeted Risk. A second wiki summary says \"or\"; the stricter reading is used.",
+  "noGold": false,
+  "order": 113
+ },
+ {
+  "id": "far-out",
+  "name": "Far Out",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "A man in the desert is looking for pieces of a ship.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "fame-or-shame"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-spaceship",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Omega",
+  "noGold": true,
+  "order": 114
+ },
+ {
+  "id": "the-final-frontier",
+  "name": "The Final Frontier",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Return with all 50 spaceship parts.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "far-out"
+   },
+   {
+    "type": "collectible",
+    "id": "c-spaceship-parts",
+    "min": 50
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-space-docker",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "chain": "Omega",
+  "noGold": true,
+  "order": 115
+ },
+ {
+  "id": "a-starlet-in-vinewood",
+  "name": "A Starlet in Vinewood",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Confront the author of a torn-up letter. Needs all 50 letter scraps.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "repossession"
+   },
+   {
+    "type": "collectible",
+    "id": "c-letter-scraps",
+    "min": 50
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Do not let him walk away"
+  ],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-a-starlet-in-vinewood-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "noGold": false,
+  "order": 116
+ },
+ {
+  "id": "the-last-one",
+  "name": "The Last One",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act7",
+  "description": "A hunter tracks something in the woods. Appears only after 100% completion.",
+  "prerequisites": [
+   {
+    "type": "completion100"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-golden-peyote",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Hit the quarry 3 times before catching it",
+   "Kill 4 animals during the chase",
+   "Reach the first site on foot"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-last-one-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin"
+  ],
+  "noGold": false,
+  "order": 117
+ },
+ {
+  "id": "seeking-the-truth",
+  "name": "Seeking the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Answer a website's questions and meet your guides.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "father-son"
+   },
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "eps-quiz",
+    "text": "Complete the identity evaluation on the Epsilon Program website"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-seeking"
+   },
+   {
+    "source": "segmentnext"
+   },
+   {
+    "source": "gamesradar-epsilon"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "note": "GTA Wiki lists Complications as the story prerequisite. PowerPyx and SegmentNext both give Father/Son plus Pulling Favors, which is what is used here.",
+  "noGold": true,
+  "order": 118
+ },
+ {
+  "id": "accepting-the-truth",
+  "name": "Accepting the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Enlightenment has a price.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "seeking-the-truth"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "eps-500",
+    "text": "Donate $500 on the Epsilon website"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "philosoph"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "noGold": true,
+  "order": 119
+ },
+ {
+  "id": "assuming-the-truth",
+  "name": "Assuming the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Deliver five specific cars.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "accepting-the-truth"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "eps-5000",
+    "text": "Donate $5,000 on the Epsilon website"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "philosoph"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "noGold": true,
+  "order": 120
+ },
+ {
+  "id": "chasing-the-truth",
+  "name": "Chasing the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Search the desert for something sacred.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "assuming-the-truth"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "philosoph"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-chasing-the-truth-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "noGold": false,
+  "order": 121
+ },
+ {
+  "id": "bearing-the-truth",
+  "name": "Bearing the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Buy the robes and wear them for 10 days.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "chasing-the-truth"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "eps-10000",
+    "text": "Donate $10,000 on the Epsilon website"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-seeking"
+   },
+   {
+    "source": "gamesradar-epsilon"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "note": "GTA Wiki names Assuming the Truth as the prerequisite; three other sources name Chasing the Truth.",
+  "noGold": true,
+  "order": 122
+ },
+ {
+  "id": "delivering-the-truth",
+  "name": "Delivering the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "Fly a plane for the cause.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "bearing-the-truth"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "philosoph"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-delivering-the-truth-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "noGold": false,
+  "order": 123
+ },
+ {
+  "id": "exercising-the-truth",
+  "name": "Exercising the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "A very long walk in the desert.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "delivering-the-truth"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "philosoph"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "noGold": true,
+  "order": 124
+ },
+ {
+  "id": "unknowing-the-truth",
+  "name": "Unknowing the Truth",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act1",
+  "description": "The final delivery. Stay loyal, or drive off with the money.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "exercising-the-truth"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "eps-robes",
+    "text": "Wear the Epsilon Robes and have $50,000 on hand"
+   }
+  ],
+  "unlocks": [
+   {
+    "id": "u-tracts",
+    "when": "action"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Defeat all Epsilon security",
+   "Take the money and escape"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "gtawiki-unknowing"
+   },
+   {
+    "source": "gamerguides-tracts"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-unknowing-the-truth-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Epsilon",
+  "noGold": false,
+  "order": 125
+ },
+ {
+  "id": "death-at-sea",
+  "name": "Death at Sea",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act3",
+  "description": "Look for the wreckage of a submarine.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "blitz-play"
+   },
+   {
+    "type": "property",
+    "id": "p-sonar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-submarine",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Abigail",
+  "noGold": true,
+  "order": 126
+ },
+ {
+  "id": "what-lies-beneath",
+  "name": "What Lies Beneath",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act3",
+  "description": "Report what the wreckage shows. Needs all 30 pieces.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "death-at-sea"
+   },
+   {
+    "type": "collectible",
+    "id": "c-submarine-pieces",
+    "min": 30
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 2,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "michael"
+  ],
+  "chain": "Abigail",
+  "noGold": true,
+  "order": 127
+ },
+ {
+  "id": "special-bonds",
+  "name": "Special Bonds",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Maude offers bounty work.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-bail",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Maude",
+  "noGold": true,
+  "order": 128
+ },
+ {
+  "id": "target-practice",
+  "name": "Target Practice",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Shoot satellite dishes and tyres with Cletus.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-target-practice-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Cletus",
+  "noGold": false,
+  "order": 129
+ },
+ {
+  "id": "fair-game",
+  "name": "Fair Game",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Learn to hunt elk.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "target-practice"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-hunting",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-fair-game-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Cletus",
+  "noGold": false,
+  "order": 130
+ },
+ {
+  "id": "nigel-and-mrs-thornhill",
+  "name": "Nigel and Mrs. Thornhill",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A British couple collects celebrity property.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Nigel",
+  "noGold": true,
+  "order": 131
+ },
+ {
+  "id": "vinewood-souvenirs-willy",
+  "name": "Vinewood Souvenirs - Willy",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Relieve a rock star of a gold tooth.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nigel-and-mrs-thornhill"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-tequila",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Take no damage in the fight",
+   "Talk to his entourage"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "gtawiki-properties"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-vinewood-souvenirs-willy-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Nigel",
+  "noGold": false,
+  "order": 132
+ },
+ {
+  "id": "vinewood-souvenirs-tyler",
+  "name": "Vinewood Souvenirs - Tyler",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Steal clothes from a mansion.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nigel-and-mrs-thornhill"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Knock out the gardener quietly",
+   "Take the clothes undetected"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-vinewood-souvenirs-tyler-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Nigel",
+  "note": "The wikis list no separate prerequisite for this one; it is given by Nigel, so it follows his introduction.",
+  "noGold": false,
+  "order": 133
+ },
+ {
+  "id": "vinewood-souvenirs-kerry",
+  "name": "Vinewood Souvenirs - Kerry",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Take a dog collar.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nigel-and-mrs-thornhill"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Stay close during the chase"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-vinewood-souvenirs-kerry-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Nigel",
+  "note": "The wikis list no separate prerequisite for this one; it is given by Nigel, so it follows his introduction.",
+  "noGold": false,
+  "order": 134
+ },
+ {
+  "id": "vinewood-souvenirs-mark",
+  "name": "Vinewood Souvenirs - Mark",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Win a golf club, one way or another.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nigel-and-mrs-thornhill"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Collect the club within 30 seconds",
+   "Headshot the target",
+   "Deal with him and three guards"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-vinewood-souvenirs-mark-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Nigel",
+  "note": "The wikis list no separate prerequisite for this one; it is given by Nigel, so it follows his introduction.",
+  "noGold": false,
+  "order": 135
+ },
+ {
+  "id": "vinewood-souvenirs-al-di-napoli",
+  "name": "Vinewood Souvenirs - Al Di Napoli",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "The biggest souvenir of all is a person.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "vinewood-souvenirs-willy"
+   },
+   {
+    "type": "mission",
+    "id": "vinewood-souvenirs-tyler"
+   },
+   {
+    "type": "mission",
+    "id": "vinewood-souvenirs-kerry"
+   },
+   {
+    "type": "mission",
+    "id": "vinewood-souvenirs-mark"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Stay close during the chase",
+   "Hit nobody in the hospital",
+   "Keep damage to the car low"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-vinewood-souvenirs-al-di-napoli-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Nigel",
+  "noGold": false,
+  "order": 136
+ },
+ {
+  "id": "vinewood-souvenirs-the-last-act",
+  "name": "Vinewood Souvenirs - The Last Act",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Decide what to do with him.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "vinewood-souvenirs-al-di-napoli"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Leave the car before the train arrives",
+   "Let the train do it"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-vinewood-souvenirs-the-last-act-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Nigel",
+  "noGold": false,
+  "order": 137
+ },
+ {
+  "id": "the-civil-border-patrol",
+  "name": "The Civil Border Patrol",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Two self-appointed border guards.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "minor-turbulence"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-the-civil-border-patrol-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Minute Men",
+  "noGold": false,
+  "order": 138
+ },
+ {
+  "id": "an-american-welcome",
+  "name": "An American Welcome",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "More of the same, with less certainty.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "the-civil-border-patrol"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-an-american-welcome-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Minute Men",
+  "noGold": false,
+  "order": 139
+ },
+ {
+  "id": "minute-man-blues",
+  "name": "Minute Man Blues",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Trevor changes sides.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "an-american-welcome"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Stun both men first",
+   "Stop both before they leave the farm"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-minute-man-blues-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Minute Men",
+  "noGold": false,
+  "order": 140
+ },
+ {
+  "id": "extra-commission",
+  "name": "Extra Commission",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "An estate agent wants a rival's signs gone.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "hang-ten"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-signs",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Josh",
+  "noGold": true,
+  "order": 141
+ },
+ {
+  "id": "closing-the-deal",
+  "name": "Closing the Deal",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Follow a rival. Needs all 15 signs destroyed.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "extra-commission"
+   },
+   {
+    "type": "collectible",
+    "id": "c-sale-signs",
+    "min": 15
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-closing-the-deal-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Josh",
+  "noGold": false,
+  "order": 142
+ },
+ {
+  "id": "surreal-estate",
+  "name": "Surreal Estate",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "A house fire for the insurance.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "closing-the-deal"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-surreal-estate-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Josh",
+  "noGold": false,
+  "order": 143
+ },
+ {
+  "id": "breach-of-contract",
+  "name": "Breach of Contract",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "Josh has been talking to the police.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "surreal-estate"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "Stop Josh before you escape",
+   "Escape in a police car"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-breach-of-contract-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Josh",
+  "noGold": false,
+  "order": 144
+ },
+ {
+  "id": "rampage-rednecks",
+  "name": "Rampage: Rednecks",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A timed fight. All gold objectives must be met in a single run.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "trevor-philips-industries"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "45 kills",
+   "3 headshots",
+   "Destroy 2 vehicles"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-rampage-rednecks-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Rampages",
+  "noGold": false,
+  "order": 145
+ },
+ {
+  "id": "rampage-vagos",
+  "name": "Rampage: Vagos",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A timed fight. All gold objectives must be met in a single run.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "rampage-rednecks"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "45 kills",
+   "6 headshots",
+   "Destroy 2 vehicles"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-rampage-vagos-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Rampages",
+  "noGold": false,
+  "order": 146
+ },
+ {
+  "id": "rampage-ballas",
+  "name": "Rampage: Ballas",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A timed fight. All gold objectives must be met in a single run.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "rampage-vagos"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "50 kills",
+   "6 headshots",
+   "Destroy 2 vehicles"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-rampage-ballas-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Rampages",
+  "noGold": false,
+  "order": 147
+ },
+ {
+  "id": "rampage-military",
+  "name": "Rampage: Military",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A timed fight. All gold objectives must be met in a single run.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "rampage-ballas"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "45 kills",
+   "6 headshots",
+   "Destroy 2 tanks"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-rampage-military-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Rampages",
+  "noGold": false,
+  "order": 148
+ },
+ {
+  "id": "rampage-hipsters",
+  "name": "Rampage: Hipsters",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A timed fight. All gold objectives must be met in a single run.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "rampage-military"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [
+   "30 kills",
+   "10 headshots",
+   "Destroy 2 vehicles"
+  ],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   },
+   {
+    "source": "sportskeeda-gold"
+   },
+   {
+    "source": "powerpyx-gold",
+    "url": "https://www.powerpyx.com/gta-v-rampage-hipsters-gold-medal-walkthrough/",
+    "label": "Gold medal walkthrough"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Rampages",
+  "noGold": false,
+  "order": 149
+ },
+ {
+  "id": "mrs-philips",
+  "name": "Mrs. Philips",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act7",
+  "description": "A relative visits Trevor. Not available after Ending A.",
+  "prerequisites": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-times-come"
+     },
+     {
+      "type": "mission",
+      "id": "the-third-way"
+     }
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Mrs. Philips",
+  "noGold": true,
+  "order": 150
+ },
+ {
+  "id": "damaged-goods",
+  "name": "Damaged Goods",
+  "type": "stranger",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act7",
+  "description": "Bring her what she asked for.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mrs-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   },
+   {
+    "source": "fandom-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "trevor"
+  ],
+  "chain": "Mrs. Philips",
+  "noGold": true,
+  "order": 151
+ }
+]

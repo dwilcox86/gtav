@@ -1,0 +1,2869 @@
+[
+ {
+  "id": "g-events-early",
+  "name": "Random events: Los Santos",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Short encounters that appear as you drive past. Any 14 events count towards 100%.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-events"
+   },
+   {
+    "source": "bloxodes-events"
+   },
+   {
+    "source": "powerpyx-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "note": "GTA Wiki says the first set opens after Pulling Favors. Events with no listed prerequisite use that rule.",
+  "countsTowards100": "any 14 events",
+  "order": 152
+ },
+ {
+  "id": "re-getaway-driver",
+  "name": "Getaway Driver",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Strawberry Ave and Forum Dr, Strawberry",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-packie",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$1,000 and Packie McReary as a heist gunman"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   },
+   {
+    "source": "gamepressure-events"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "key": true,
+  "note": "Help him escape: killing him, or delivering him to the Altruists, loses the recruit.",
+  "countsTowards100": "any 14 events",
+  "order": 153
+ },
+ {
+  "id": "re-atm-robbery",
+  "name": "ATM Robbery",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Cash machines around San Andreas",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $500 to $2,000, or 10% for returning it"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 154
+ },
+ {
+  "id": "re-bike-thief-1",
+  "name": "Bike Thief City 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Little Bighorn Ave, Rancho",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "+3 Stamina, and later a $100,000 stock gift by email"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   },
+   {
+    "source": "gtawiki-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "key": true,
+  "note": "Return the bike. The email needs the stock exchange, which opens after Friend Request.",
+  "countsTowards100": "any 14 events",
+  "order": 155
+ },
+ {
+  "id": "re-bike-thief-2",
+  "name": "Bike Thief City 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Bridge St, Hawick",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "+3 Stamina"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 156
+ },
+ {
+  "id": "re-sport-bike-thief",
+  "name": "Sport Bike Thief",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "North Rockford Dr, Richman",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep the Bati 801, or +5 Driving"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 157
+ },
+ {
+  "id": "re-car-theft-1",
+  "name": "Car Theft 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Great Ocean Hwy near Hookies",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "A unique pink Peyote, or +5 Driving"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 158
+ },
+ {
+  "id": "re-car-theft-2",
+  "name": "Car Theft 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Exceptionalists Way, airport",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "A Rocoto, or +5 Driving and a suit"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 159
+ },
+ {
+  "id": "re-chase-city-1",
+  "name": "Chase Thieves City 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Hawick Ave, Hawick",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $2,000, or $200 for returning it"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 160
+ },
+ {
+  "id": "re-chase-city-2",
+  "name": "Chase Thieves City 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "San Andreas Ave, Textile City",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $500, or $50 for returning it"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 161
+ },
+ {
+  "id": "re-mugging-1",
+  "name": "Mugging 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Strawberry Ave, Chamberlain Hills",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $200, or $20 for returning it"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 162
+ },
+ {
+  "id": "re-mugging-2",
+  "name": "Mugging 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Meteor St, Hawick",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "No cash"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 163
+ },
+ {
+  "id": "re-mugging-3",
+  "name": "Mugging 3",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Vespucci Blvd, Pillbox Hill",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $2,000, or $200 for returning it"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 164
+ },
+ {
+  "id": "re-shop-robbery-1",
+  "name": "Shop Robbery 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Eastbourne Way, Rockford Hills",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $2,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 165
+ },
+ {
+  "id": "re-shop-robbery-2",
+  "name": "Shop Robbery 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Prosperity St Promenade, Del Perro",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $2,000, or 25% off next time"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 166
+ },
+ {
+  "id": "re-gang-intimidation",
+  "name": "Gang Intimidation",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "El Rancho Blvd and Fudge Ln",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "complications"
+   },
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$200 to $500"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 167
+ },
+ {
+  "id": "re-simeon",
+  "name": "Simeon Yetarian",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Premium Deluxe Motorsport, Strawberry",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friend-request"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   },
+   {
+    "source": "gtawiki-events"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-events-early",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "expires": [
+   {
+    "type": "any",
+    "of": [
+     {
+      "type": "mission",
+      "id": "the-jewel-store-job-loud"
+     },
+     {
+      "type": "mission",
+      "id": "the-jewel-store-job-smart"
+     }
+    ]
+   }
+  ],
+  "note": "Missable: only between Friend Request and The Jewel Store Job.",
+  "key": true,
+  "countsTowards100": "any 14 events",
+  "order": 168
+ },
+ {
+  "id": "re-bus-tour",
+  "name": "Bus Tour",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Alta St, Downtown Vinewood",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Costs $40"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 169
+ },
+ {
+  "id": "re-construction-accident",
+  "name": "Construction Accident",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Calais Ave, Little Seoul",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "+2 Driving"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 170
+ },
+ {
+  "id": "re-domestic",
+  "name": "Domestic",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Didion Dr, Vinewood Hills",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$80 and a new golf opponent"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 171
+ },
+ {
+  "id": "re-drunk-driver-1",
+  "name": "Drunk Driver 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Aguja St, La Puerta",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$80"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 172
+ },
+ {
+  "id": "re-escape-paparazzi",
+  "name": "Escape Paparazzi",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Vinewood Blvd, Downtown Vinewood",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$750"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 173
+ },
+ {
+  "id": "re-hitch-lift-2",
+  "name": "Hitch Lift 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "North Calafia Way, Mount Chiliad",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "+5 Driving and a new contact"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 174
+ },
+ {
+  "id": "re-snatched",
+  "name": "Snatched",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "South Mo Milton Dr, Vinewood Hills",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-early",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 175
+ },
+ {
+  "id": "g-security-vans",
+  "name": "Security vans",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Ten armoured vans to rob. Each counts as a separate random event.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   },
+   {
+    "source": "gtawiki-events"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "countsTowards100": "any 14 events",
+  "order": 176
+ },
+ {
+  "id": "re-security-van-1",
+  "name": "Security Van 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "La Puerta, Globe Oil",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 177
+ },
+ {
+  "id": "re-security-van-2",
+  "name": "Security Van 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Little Seoul, Lucky Plucker",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 178
+ },
+ {
+  "id": "re-security-van-3",
+  "name": "Security Van 3",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Paleto Bay, Paleto Blvd",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 179
+ },
+ {
+  "id": "re-security-van-4",
+  "name": "Security Van 4",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Little Seoul, Adam's Apple Blvd",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 180
+ },
+ {
+  "id": "re-security-van-5",
+  "name": "Security Van 5",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Vespucci Canals, Prosperity St",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 181
+ },
+ {
+  "id": "re-security-van-6",
+  "name": "Security Van 6",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Little Seoul, San Andreas Ave",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 182
+ },
+ {
+  "id": "re-security-van-7",
+  "name": "Security Van 7",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "San Chianski, Chianski Passage",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 183
+ },
+ {
+  "id": "re-security-van-8",
+  "name": "Security Van 8",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Tongva Hills, Great Ocean Hwy",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 184
+ },
+ {
+  "id": "re-security-van-9",
+  "name": "Security Van 9",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Cypress Flats, El Rancho Blvd",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 185
+ },
+ {
+  "id": "re-security-van-10",
+  "name": "Security Van 10",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "La Mesa, Supply St",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$3,000 to $8,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-security-vans",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 186
+ },
+ {
+  "id": "g-events-county",
+  "name": "Random events: Blaine County",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "A second set of encounters, mostly outside the city.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-events"
+   },
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "countsTowards100": "any 14 events",
+  "order": 187
+ },
+ {
+  "id": "re-crash-rescue",
+  "name": "Crash Rescue",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Great Ocean Hwy at Mount Chiliad",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-taliana",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Taliana Martinez as a heist driver"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   },
+   {
+    "source": "gtawiki-events"
+   }
+  ],
+  "verificationStatus": "verified",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "key": true,
+  "note": "Drive her to safety before time runs out. She asks for a small cut and drives as well as anyone.",
+  "countsTowards100": "any 14 events",
+  "order": 188
+ },
+ {
+  "id": "re-abandoned-1",
+  "name": "Abandoned Vehicle 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Smoke Tree Rd, Grand Senora Desert",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Possible Stun Gun"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 189
+ },
+ {
+  "id": "re-abandoned-2",
+  "name": "Abandoned Vehicle 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "RON Alternates Wind Farm",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 190
+ },
+ {
+  "id": "re-arrests-1",
+  "name": "Arrests 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Grapeseed, by the farm",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$250 for helping the suspect"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 191
+ },
+ {
+  "id": "re-arrests-2",
+  "name": "Arrests 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Senora Fwy, near Rex's Diner",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 192
+ },
+ {
+  "id": "re-chase-country-1",
+  "name": "Chase Thieves Country 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Grapeseed Main St",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $250"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 193
+ },
+ {
+  "id": "re-chase-country-2",
+  "name": "Chase Thieves Country 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Route 68",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Keep $120"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 194
+ },
+ {
+  "id": "re-countryside-robbery",
+  "name": "Countryside Robbery",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Route 68, Harmony",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$5,000 per briefcase, or up to $10,000 for helping"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 195
+ },
+ {
+  "id": "re-border-patrol-1",
+  "name": "Border Patrol 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Mount Haan Rd",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "About $700 across all three"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 196
+ },
+ {
+  "id": "re-border-patrol-2",
+  "name": "Border Patrol 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Tataviam Mountains",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 197
+ },
+ {
+  "id": "re-border-patrol-3",
+  "name": "Border Patrol 3",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Raton Canyon",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 198
+ },
+ {
+  "id": "re-luring",
+  "name": "Luring Girl Into Alley",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Supply St, La Mesa",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$10 to $50"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 199
+ },
+ {
+  "id": "re-deal-gone-wrong",
+  "name": "Deal Gone Wrong",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Chiliad Mountain State Wilderness",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$25,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "key": true,
+  "countsTowards100": "any 14 events",
+  "order": 200
+ },
+ {
+  "id": "re-drug-shootout",
+  "name": "Drug Shootout",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Braddock Farm, north of Grapeseed",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Briefcase of cash; sources disagree on the amount"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "trevor"
+  ],
+  "key": true,
+  "countsTowards100": "any 14 events",
+  "order": 201
+ },
+ {
+  "id": "re-burial",
+  "name": "Burial",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "North Point, Paleto Bay",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$60,000 later, from the family"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "key": true,
+  "note": "Take her home. Trevor can deliver her to the Altruists instead, which forfeits the reward.",
+  "countsTowards100": "any 14 events",
+  "order": 202
+ },
+ {
+  "id": "re-drunk-driver-2",
+  "name": "Drunk Driver 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Armadillo Ave, Sandy Shores",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$40"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 203
+ },
+ {
+  "id": "re-prisoner-lift-2",
+  "name": "Prisoner Lift 2",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "South of Bolingbroke",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 204
+ },
+ {
+  "id": "re-stag-do",
+  "name": "Stag Do Running Man",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Route 68, Great Chaparral",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "mr-philips"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "White Super Diamond"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-county",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 205
+ },
+ {
+  "id": "g-events-late",
+  "name": "Random events: after the reunion",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "The last regular set of encounters.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   },
+   {
+    "source": "gtawiki-events"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "countsTowards100": "any 14 events",
+  "order": 206
+ },
+ {
+  "id": "re-gang-fight",
+  "name": "Countryside Gang Fight",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Marina Dr, Alamo Sea",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$1,000"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-late",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 207
+ },
+ {
+  "id": "re-hitch-lift-1",
+  "name": "Hitch Lift 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Ineseno Rd, Banham Canyon",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$100, +5 Driving and a stock tip"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-late",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 208
+ },
+ {
+  "id": "re-hitch-lift-3",
+  "name": "Hitch Lift 3",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "East Joshua Rd",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "+5 Driving"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-late",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 209
+ },
+ {
+  "id": "re-hitch-lift-4",
+  "name": "Hitch Lift 4",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Route 68, Great Chaparral",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "+5 Driving"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-late",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 210
+ },
+ {
+  "id": "re-prisoner-lift-1",
+  "name": "Prisoner Lift 1",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "North of Bolingbroke",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "+3 Driving"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-late",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 211
+ },
+ {
+  "id": "re-rogue-altruists",
+  "name": "Rogue Altruists",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "michael",
+   "franklin"
+  ],
+  "act": "act2",
+  "description": "Baytree Canyon Rd",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "friends-reunited"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "$80"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "parent": "g-events-late",
+  "startableBy": [
+   "michael",
+   "franklin"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 212
+ },
+ {
+  "id": "g-events-enhanced",
+  "name": "Random events: newer versions",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Two extra encounters that award special vehicles.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   },
+   {
+    "type": "version",
+    "in": [
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "verified",
+  "isGroup": true,
+  "availableVersions": [
+   "enhanced",
+   "returning"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 213
+ },
+ {
+  "id": "re-duel",
+  "name": "Duel",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Route 68, Grand Senora Desert",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "pulling-favors"
+   },
+   {
+    "type": "version",
+    "in": [
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Duke O'Death"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "parent": "g-events-enhanced",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "note": "One source lists this for all newer versions; CheatCC says the car is for returning players only.",
+  "countsTowards100": "any 14 events",
+  "order": 214
+ },
+ {
+  "id": "re-sea-plane",
+  "name": "Sea Plane",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Cove east of the wind farm",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "nervous-ron"
+   },
+   {
+    "type": "version",
+    "in": [
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [
+   {
+    "type": "other",
+    "text": "Dodo seaplane"
+   }
+  ],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   }
+  ],
+  "verificationStatus": "conflict",
+  "parent": "g-events-enhanced",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "note": "One source lists this for all newer versions; CheatCC says it is for returning players only.",
+  "countsTowards100": "any 14 events",
+  "order": 215
+ },
+ {
+  "id": "monkey-mosaic-event",
+  "name": "Monkey Mosaic",
+  "type": "random-event",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act7",
+  "description": "Turn up at a car workshop once every mosaic is photographed.",
+  "prerequisites": [
+   {
+    "type": "collectible",
+    "id": "c-monkey-mosaics",
+    "min": 50
+   },
+   {
+    "type": "version",
+    "in": [
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-gogo",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-events-2"
+   },
+   {
+    "source": "playstation-blog"
+   }
+  ],
+  "verificationStatus": "verified",
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "availableVersions": [
+   "returning"
+  ],
+  "countsTowards100": "any 14 events",
+  "order": 216
+ }
+]

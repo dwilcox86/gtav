@@ -1,0 +1,118 @@
+[
+ {
+  "id": "franklin",
+  "name": "Franklin",
+  "letter": "F",
+  "availableAfter": {
+   "type": "mission",
+   "id": "prologue"
+  },
+  "lockouts": [
+   {
+    "from": {
+     "type": "any",
+     "of": [
+      {
+       "type": "mission",
+       "id": "the-jewel-store-job-loud"
+      },
+      {
+       "type": "mission",
+       "id": "the-jewel-store-job-smart"
+      }
+     ]
+    },
+    "until": {
+     "type": "mission",
+     "id": "friends-reunited"
+    },
+    "text": "Franklin is not playable until Friends Reunited."
+   }
+  ],
+  "lostAfter": null,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "fandom-missions"
+   }
+  ]
+ },
+ {
+  "id": "michael",
+  "name": "Michael",
+  "letter": "M",
+  "availableAfter": {
+   "type": "mission",
+   "id": "complications"
+  },
+  "lockouts": [
+   {
+    "from": {
+     "type": "any",
+     "of": [
+      {
+       "type": "mission",
+       "id": "the-jewel-store-job-loud"
+      },
+      {
+       "type": "mission",
+       "id": "the-jewel-store-job-smart"
+      }
+     ]
+    },
+    "until": {
+     "type": "mission",
+     "id": "friends-reunited"
+    },
+    "text": "Michael is not playable until Friends Reunited."
+   },
+   {
+    "from": {
+     "type": "mission",
+     "id": "bury-the-hatchet"
+    },
+    "until": {
+     "type": "mission",
+     "id": "fresh-meat"
+    },
+    "text": "Michael is not playable until Fresh Meat is done."
+   }
+  ],
+  "lostAfter": {
+   "type": "mission",
+   "id": "the-times-come"
+  },
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "fandom-missions"
+   }
+  ]
+ },
+ {
+  "id": "trevor",
+  "name": "Trevor",
+  "letter": "T",
+  "availableAfter": {
+   "type": "mission",
+   "id": "mr-philips"
+  },
+  "lockouts": [],
+  "lostAfter": {
+   "type": "mission",
+   "id": "something-sensible"
+  },
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "fandom-missions"
+   }
+  ]
+ }
+]

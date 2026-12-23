@@ -1,0 +1,638 @@
+[
+ {
+  "id": "c-letter-scraps",
+  "name": "Letter Scraps",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Torn pieces of a letter that name a killer.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "repossession"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtamaster"
+   },
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "gtawiki-sf"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 50,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 298
+ },
+ {
+  "id": "c-spaceship-parts",
+  "name": "Spaceship Parts",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Glowing fragments for Omega.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "far-out"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "gtawiki-sf"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "count": 50,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "note": "The sources tie the 50 parts to Omega's second mission. They do not say outright whether parts can be found before meeting him.",
+  "order": 299
+ },
+ {
+  "id": "c-submarine-pieces",
+  "name": "Submarine Pieces",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "michael"
+  ],
+  "act": "act3",
+  "description": "Wreckage on the sea floor, tracked by phone.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "death-at-sea"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "count": 30,
+  "startableBy": [
+   "michael"
+  ],
+  "note": "The Immersive Story Guide says 50 pieces; GTA Wiki says 30.",
+  "order": 300
+ },
+ {
+  "id": "c-nuclear-waste",
+  "name": "Nuclear Waste",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act2",
+  "description": "Barrels on the sea floor, $23,000 each and $250,000 for all.",
+  "prerequisites": [
+   {
+    "type": "property",
+    "id": "p-sonar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "fandom-properties"
+   },
+   {
+    "source": "powerpyx-wiki"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 30,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "order": 301
+ },
+ {
+  "id": "c-hidden-packages",
+  "name": "Hidden Packages",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Sunken briefcases of cash.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "philosoph"
+   }
+  ],
+  "verificationStatus": "uncertain",
+  "count": 12,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "note": "The count of 12 comes from general knowledge of the game, not from a page read for this project.",
+  "order": 302
+ },
+ {
+  "id": "c-epsilon-tracts",
+  "name": "Epsilon Tracts",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Ten tracts found strictly in order, one at a time. Only Michael receives the clues; anyone can collect them.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "unknowing-the-truth"
+   }
+  ],
+  "additionalConditions": [
+   {
+    "type": "action",
+    "id": "tract-text",
+    "text": "Wait about 24 in-game hours for Marnie's message, which gives the first clue"
+   }
+  ],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-tracts"
+   },
+   {
+    "source": "fandom-tracts"
+   },
+   {
+    "source": "gamerguides-tracts"
+   },
+   {
+    "source": "gtaboss-tracts"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 10,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "note": "Opens only after the eighth and last Epsilon mission, whichever way it ends. Starting the Epsilon chain is not enough.",
+  "order": 303
+ },
+ {
+  "id": "c-sale-signs",
+  "name": "For Sale signs",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "trevor"
+  ],
+  "act": "act4",
+  "description": "A rival estate agent's signs, to be destroyed.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "extra-commission"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "gtawiki-sf"
+   }
+  ],
+  "verificationStatus": "single-source",
+  "count": 15,
+  "startableBy": [
+   "trevor"
+  ],
+  "order": 304
+ },
+ {
+  "id": "c-stunt-jumps",
+  "name": "Unique Stunt Jumps",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Ramps around the map. 25 are needed for 100%.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "gtabase-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 50,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "threshold": 25,
+  "order": 305
+ },
+ {
+  "id": "c-under-bridges",
+  "name": "Under the Bridge",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Fly under bridges. 25 are needed for 100%.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "gtabase-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 50,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "threshold": 25,
+  "note": "The Immersive Story Guide says 15; two other sources say 25.",
+  "order": 306
+ },
+ {
+  "id": "c-knife-flights",
+  "name": "Knife Flights",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Fly sideways between buildings. 8 are needed for 100%.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": true,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "powerpyx-100"
+   },
+   {
+    "source": "gtabase-100"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 15,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "threshold": 8,
+  "order": 307
+ },
+ {
+  "id": "c-wildlife",
+  "name": "Wildlife Photography",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin"
+  ],
+  "act": "act1",
+  "description": "Photograph 20 animals for the tourist board.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "paparazzo"
+   },
+   {
+    "type": "version",
+    "in": [
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-kraken",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "bloxodes-hobbies-2"
+   },
+   {
+    "source": "playstation-blog"
+   },
+   {
+    "source": "segmentnext"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 20,
+  "startableBy": [
+   "franklin"
+  ],
+  "availableVersions": [
+   "returning"
+  ],
+  "order": 308
+ },
+ {
+  "id": "c-monkey-mosaics",
+  "name": "Monkey Mosaics",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Photograph street art across the city.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [
+   {
+    "id": "u-monkey-outfits",
+    "when": "immediate"
+   }
+  ],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "cheatcc"
+   },
+   {
+    "source": "playstation-blog"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 50,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "availableVersions": [
+   "enhanced",
+   "returning"
+  ],
+  "order": 309
+ },
+ {
+  "id": "c-peyote",
+  "name": "Peyote Plants",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act1",
+  "description": "Eat one to play as an animal.",
+  "prerequisites": [
+   {
+    "type": "mission",
+    "id": "franklin-and-lamar"
+   },
+   {
+    "type": "version",
+    "in": [
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 1,
+  "sources": [
+   {
+    "source": "cheatcc"
+   },
+   {
+    "source": "sportskeeda-enhanced"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 27,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "availableVersions": [
+   "enhanced",
+   "returning"
+  ],
+  "order": 310
+ },
+ {
+  "id": "c-golden-peyote",
+  "name": "Golden Peyote Plants",
+  "type": "collectible",
+  "lane": "side",
+  "characters": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "act": "act7",
+  "description": "A final hunt that needs 100% completion and all 27 regular plants.",
+  "prerequisites": [
+   {
+    "type": "collectible",
+    "id": "c-peyote",
+    "min": 27
+   },
+   {
+    "type": "completion100"
+   },
+   {
+    "type": "version",
+    "in": [
+     "enhanced",
+     "returning"
+    ]
+   }
+  ],
+  "additionalConditions": [],
+  "unlocks": [],
+  "rewards": [],
+  "goldMedalObjectives": [],
+  "requiredFor100Percent": false,
+  "spoilerLevel": 3,
+  "sources": [
+   {
+    "source": "cheatcc"
+   },
+   {
+    "source": "sportskeeda-enhanced"
+   }
+  ],
+  "verificationStatus": "verified",
+  "count": 7,
+  "startableBy": [
+   "franklin",
+   "michael",
+   "trevor"
+  ],
+  "availableVersions": [
+   "enhanced",
+   "returning"
+  ],
+  "note": "You must also have spared the creature in The Last One.",
+  "order": 311
+ }
+]

@@ -1,0 +1,644 @@
+[
+ {
+  "id": "u-franklin",
+  "name": "Franklin is playable",
+  "category": "character",
+  "detail": "You control Franklin from here."
+ },
+ {
+  "id": "u-michael",
+  "name": "Michael is playable",
+  "category": "character",
+  "detail": "Switch between Franklin and Michael. Opens Michael's own side content."
+ },
+ {
+  "id": "u-trevor",
+  "name": "Trevor is playable",
+  "category": "character",
+  "detail": "Trevor becomes playable. Until Friends Reunited he is the only one you can use."
+ },
+ {
+  "id": "u-all-three",
+  "name": "All three characters together",
+  "category": "character",
+  "detail": "Michael and Franklin return, and you can switch freely between all three."
+ },
+ {
+  "id": "u-michael-back",
+  "name": "Michael is playable again",
+  "category": "character",
+  "detail": "Michael was out of reach after Bury the Hatchet."
+ },
+ {
+  "id": "u-return-city",
+  "name": "Michael and Trevor can return to the city",
+  "category": "location",
+  "detail": "They no longer have to keep out of Los Santos."
+ },
+ {
+  "id": "u-stunts",
+  "name": "Stunt jumps, bridges and knife flights",
+  "category": "challenge",
+  "detail": "Free-roam challenges you can start once you control Franklin. Aircraft are easier to come by later.",
+  "target": "c-stunt-jumps"
+ },
+ {
+  "id": "u-letters",
+  "name": "Letter Scraps",
+  "category": "collectible",
+  "detail": "Fifty scraps lead to A Starlet in Vinewood. Any character can collect them.",
+  "target": "c-letter-scraps"
+ },
+ {
+  "id": "u-tonya",
+  "name": "Tonya's towing jobs",
+  "category": "side",
+  "detail": "Pulling Favors opens. The main story needs it, even though it is a side mission.",
+  "target": "pulling-favors"
+ },
+ {
+  "id": "u-beverly",
+  "name": "Hao and Beverly",
+  "category": "side",
+  "detail": "Shift Work and Paparazzo both open.",
+  "target": "shift-work"
+ },
+ {
+  "id": "u-events-early",
+  "name": "Random events begin",
+  "category": "side",
+  "detail": "The first set of random events starts to appear. Any 14 count towards 100%.",
+  "target": "g-events-early"
+ },
+ {
+  "id": "u-events-county",
+  "name": "Blaine County random events",
+  "category": "side",
+  "detail": "A second set of random events opens, including the one that recruits Taliana.",
+  "target": "g-events-county"
+ },
+ {
+  "id": "u-events-late",
+  "name": "More random events",
+  "category": "side",
+  "detail": "Hitchhikers and other late encounters open.",
+  "target": "g-events-late"
+ },
+ {
+  "id": "u-simeon",
+  "name": "Simeon encounter (missable)",
+  "category": "side",
+  "detail": "Visit the dealership with Michael or Franklin before The Jewel Store Job.",
+  "target": "re-simeon"
+ },
+ {
+  "id": "u-golf",
+  "name": "Golf",
+  "category": "activity",
+  "detail": "Nine holes at or under par count towards 100%.",
+  "target": "golf"
+ },
+ {
+  "id": "u-tennis",
+  "name": "Tennis",
+  "category": "activity",
+  "detail": "One win counts towards 100%. Michael or Trevor only.",
+  "target": "tennis"
+ },
+ {
+  "id": "u-darts",
+  "name": "Darts",
+  "category": "activity",
+  "detail": "One win counts towards 100%.",
+  "target": "darts"
+ },
+ {
+  "id": "u-yoga",
+  "name": "Yoga",
+  "category": "activity",
+  "detail": "Repeatable with Michael. It does not count towards 100%.",
+  "target": "yoga"
+ },
+ {
+  "id": "u-triathlon",
+  "name": "Triathlons",
+  "category": "race",
+  "detail": "Three events. All three count towards 100%.",
+  "target": "g-triathlon"
+ },
+ {
+  "id": "u-street-races",
+  "name": "Street races",
+  "category": "race",
+  "detail": "Five night races for Franklin. They open once Shift Work is done.",
+  "target": "g-street-races"
+ },
+ {
+  "id": "u-offroad",
+  "name": "Off-road races",
+  "category": "race",
+  "detail": "Six races, opened one at a time.",
+  "target": "g-offroad"
+ },
+ {
+  "id": "u-sea-races",
+  "name": "Sea races",
+  "category": "race",
+  "detail": "Four jet-ski races, all open at once.",
+  "target": "g-sea-races"
+ },
+ {
+  "id": "u-stockcar",
+  "name": "Stock car races",
+  "category": "race",
+  "detail": "Returning-player versions only. Ron sends a text first.",
+  "target": "g-stock-cars"
+ },
+ {
+  "id": "u-flight",
+  "name": "Flight School",
+  "category": "training",
+  "detail": "Twelve lessons at the airport. The best way to make later flying missions easier.",
+  "target": "g-flight-school"
+ },
+ {
+  "id": "u-ammu-discount",
+  "name": "Weapon shop discount",
+  "category": "money",
+  "detail": "10%, 15% or 25% off for bronze, silver or gold medals.",
+  "target": "g-shooting-range"
+ },
+ {
+  "id": "u-parachute",
+  "name": "Parachute",
+  "category": "ability",
+  "detail": "Carried for free from here."
+ },
+ {
+  "id": "u-parachuting",
+  "name": "Parachute jumps",
+  "category": "challenge",
+  "detail": "Thirteen jumps. All are needed for 100% and for Dom's last mission.",
+  "target": "g-parachuting"
+ },
+ {
+  "id": "u-hunting",
+  "name": "Hunting",
+  "category": "activity",
+  "detail": "Repeatable daytime hunting with Trevor.",
+  "target": "hunting"
+ },
+ {
+  "id": "u-lsc",
+  "name": "Los Santos Customs",
+  "category": "location",
+  "detail": "Vehicle modification shops become available."
+ },
+ {
+  "id": "u-lsc-final",
+  "name": "Final vehicle upgrades",
+  "category": "vehicle",
+  "detail": "The top tier of upgrades appears at Los Santos Customs."
+ },
+ {
+  "id": "u-clothes",
+  "name": "Clothing stores",
+  "category": "location",
+  "detail": "Clothing shops open."
+ },
+ {
+  "id": "u-stocks",
+  "name": "Stock market",
+  "category": "money",
+  "detail": "Buy and sell shares from the phone."
+ },
+ {
+  "id": "u-stock-tips",
+  "name": "Stock tips from Lester",
+  "category": "money",
+  "detail": "Each remaining contract moves share prices. Prices respond most usefully when you have a lot to invest.",
+  "target": "the-multi-target-assassination"
+ },
+ {
+  "id": "u-assassin",
+  "name": "Lester's assassinations",
+  "category": "side",
+  "detail": "The first contract opens and is needed for the story. The rest are optional for it.",
+  "target": "the-hotel-assassination"
+ },
+ {
+  "id": "u-rickie",
+  "name": "Rickie Lukens (hacker)",
+  "category": "crew",
+  "detail": "A cheap hacker you can hire for heists."
+ },
+ {
+  "id": "u-packie",
+  "name": "Packie McReary (gunman)",
+  "category": "crew",
+  "detail": "A strong gunman for a modest cut.",
+  "target": "re-getaway-driver"
+ },
+ {
+  "id": "u-taliana",
+  "name": "Taliana Martinez (driver)",
+  "category": "crew",
+  "detail": "An excellent driver for a very small cut. Rescue her in the Crash Rescue event.",
+  "target": "re-crash-rescue"
+ },
+ {
+  "id": "u-chef",
+  "name": "Chef (gunman)",
+  "category": "crew",
+  "detail": "Sources disagree on when he can be hired: one says here, one Blitz Play, one The Paleto Score after a phone call."
+ },
+ {
+  "id": "u-daryl",
+  "name": "Daryl Johns (gunman)",
+  "category": "crew",
+  "detail": "GTA Master lists him as a crew option from here."
+ },
+ {
+  "id": "u-lester",
+  "name": "Lester as a contact",
+  "category": "location",
+  "detail": "Lester is added to the phone."
+ },
+ {
+  "id": "u-chop",
+  "name": "Chop",
+  "category": "ability",
+  "detail": "Walk him and play fetch with Franklin. Counts towards 100%.",
+  "target": "m-chop"
+ },
+ {
+  "id": "u-epsilon",
+  "name": "The Epsilon Program",
+  "category": "side",
+  "detail": "Michael can visit the website. Complete the evaluation to be sent the first location.",
+  "target": "seeking-the-truth"
+ },
+ {
+  "id": "u-tracts",
+  "name": "Epsilon Tracts",
+  "category": "collectible",
+  "detail": "Ten tracts, found in a fixed order. They open only after the last Epsilon mission and a wait for Marnie's message. They do not count towards 100%.",
+  "target": "c-epsilon-tracts"
+ },
+ {
+  "id": "u-omega",
+  "name": "Omega",
+  "category": "side",
+  "detail": "Franklin can meet a man looking for spaceship parts.",
+  "target": "far-out"
+ },
+ {
+  "id": "u-spaceship",
+  "name": "Spaceship Parts",
+  "category": "collectible",
+  "detail": "Fifty parts. All are needed for 100%.",
+  "target": "c-spaceship-parts"
+ },
+ {
+  "id": "u-space-docker",
+  "name": "Space Docker",
+  "category": "vehicle",
+  "detail": "A special vehicle for finishing Omega's request. This reward comes from general knowledge of the game rather than a page read for this project.",
+  "verificationStatus": "uncertain"
+ },
+ {
+  "id": "u-submarine",
+  "name": "Submarine Pieces",
+  "category": "collectible",
+  "detail": "Thirty pieces on the sea floor.",
+  "target": "c-submarine-pieces"
+ },
+ {
+  "id": "u-abigail",
+  "name": "Abigail Mathers",
+  "category": "side",
+  "detail": "Buy the Sonar Collections Dock and Michael can meet her there.",
+  "target": "death-at-sea"
+ },
+ {
+  "id": "u-waste",
+  "name": "Nuclear Waste",
+  "category": "collectible",
+  "detail": "Thirty barrels to recover by submarine.",
+  "target": "c-nuclear-waste"
+ },
+ {
+  "id": "u-signs",
+  "name": "For Sale signs",
+  "category": "collectible",
+  "detail": "Fifteen signs to destroy for Josh.",
+  "target": "c-sale-signs"
+ },
+ {
+  "id": "u-wildlife",
+  "name": "Wildlife Photography",
+  "category": "challenge",
+  "detail": "Returning-player versions only. Twenty animals.",
+  "target": "c-wildlife"
+ },
+ {
+  "id": "u-kraken",
+  "name": "Kraken submarine",
+  "category": "vehicle",
+  "detail": "Reward for all 20 wildlife photographs."
+ },
+ {
+  "id": "u-gogo",
+  "name": "Go Go Monkey Blista",
+  "category": "vehicle",
+  "detail": "Reward for the mosaics event."
+ },
+ {
+  "id": "u-monkey-outfits",
+  "name": "Monkey outfits",
+  "category": "ability",
+  "detail": "Outfits for photographing every mosaic."
+ },
+ {
+  "id": "u-stockcar-prizes",
+  "name": "Liveried stock cars",
+  "category": "vehicle",
+  "detail": "One car for each race won."
+ },
+ {
+  "id": "u-golden-peyote",
+  "name": "Golden Peyote Plants",
+  "category": "collectible",
+  "detail": "Needs 100% completion and every regular plant.",
+  "target": "c-golden-peyote"
+ },
+ {
+  "id": "u-property",
+  "name": "Businesses for sale",
+  "category": "business",
+  "detail": "Most For Sale signs become active. Five purchases count towards 100%.",
+  "target": "g-businesses"
+ },
+ {
+  "id": "u-hangar",
+  "name": "McKenzie Field Hangar",
+  "category": "business",
+  "detail": "Trevor can buy it for $150,000.",
+  "target": "p-hangar"
+ },
+ {
+  "id": "u-arms",
+  "name": "Arms trafficking",
+  "category": "money",
+  "detail": "Air and ground jobs for Trevor.",
+  "target": "g-arms-air"
+ },
+ {
+  "id": "u-tequila",
+  "name": "Tequi-la-la for sale",
+  "category": "business",
+  "detail": "The bar can be bought by anyone.",
+  "target": "p-tequila"
+ },
+ {
+  "id": "u-sonar",
+  "name": "Sonar Collections Dock",
+  "category": "business",
+  "detail": "Can be bought for $250,000. Opens the nuclear waste hunt.",
+  "target": "p-sonar"
+ },
+ {
+  "id": "u-impound",
+  "name": "LSPD Auto Impound",
+  "category": "business",
+  "detail": "Franklin can buy it once Tonya's jobs and Friends Reunited are done.",
+  "target": "p-impound"
+ },
+ {
+  "id": "u-sandy-airfield",
+  "name": "Sandy Shores Airfield",
+  "category": "location",
+  "detail": "Trevor's airstrip and aircraft storage."
+ },
+ {
+  "id": "u-floyd",
+  "name": "Floyd's apartment",
+  "category": "location",
+  "detail": "Trevor's safehouse in the city."
+ },
+ {
+  "id": "u-vinewood-home",
+  "name": "Franklin's house in Vinewood Hills",
+  "category": "location",
+  "detail": "A new safehouse with a bigger garage."
+ },
+ {
+  "id": "u-unicorn",
+  "name": "Vanilla Unicorn",
+  "category": "location",
+  "detail": "Trevor's new safehouse and business."
+ },
+ {
+  "id": "u-backlot",
+  "name": "Backlot City access",
+  "category": "location",
+  "detail": "Michael can enter the film studio freely."
+ },
+ {
+  "id": "u-tennis-court",
+  "name": "Michael's tennis court",
+  "category": "location",
+  "detail": "Play at home again."
+ },
+ {
+  "id": "u-carbine",
+  "name": "Carbine Rifle and tear gas",
+  "category": "weapon",
+  "detail": "Available at weapon shops."
+ },
+ {
+  "id": "u-ap-pistol",
+  "name": "AP Pistol",
+  "category": "weapon",
+  "detail": "Available after this mission."
+ },
+ {
+  "id": "u-heavy-sniper",
+  "name": "Heavy Sniper",
+  "category": "weapon",
+  "detail": "Available after this mission."
+ },
+ {
+  "id": "u-homing",
+  "name": "Homing Launcher",
+  "category": "weapon",
+  "detail": "Available after this mission."
+ },
+ {
+  "id": "u-pdw",
+  "name": "Combat PDW",
+  "category": "weapon",
+  "detail": "Available after this mission. Newer versions only, as far as the sources suggest."
+ },
+ {
+  "id": "u-adv-rifle",
+  "name": "Advanced Rifle",
+  "category": "weapon",
+  "detail": "Available after this mission."
+ },
+ {
+  "id": "u-jerrycan",
+  "name": "Jerry Can",
+  "category": "weapon",
+  "detail": "Available after this mission."
+ },
+ {
+  "id": "u-jb700",
+  "name": "JB 700",
+  "category": "vehicle",
+  "detail": "The spy car can be bought from a website."
+ },
+ {
+  "id": "u-nigel",
+  "name": "Nigel and Mrs. Thornhill",
+  "category": "side",
+  "detail": "A six-part hunt for celebrity souvenirs. One part unlocks Tequi-la-la.",
+  "target": "nigel-and-mrs-thornhill"
+ },
+ {
+  "id": "u-altruist",
+  "name": "Altruist Camp",
+  "category": "side",
+  "detail": "Trevor can deliver passengers. Never deliver a potential crew member.",
+  "target": "altruist-shootout"
+ },
+ {
+  "id": "u-rampage",
+  "name": "Rampages",
+  "category": "challenge",
+  "detail": "Five timed fights, opened one at a time.",
+  "target": "rampage-rednecks"
+ },
+ {
+  "id": "u-bail",
+  "name": "Bail bonds",
+  "category": "money",
+  "detail": "Meet Maude first. Four bounties, worth more alive.",
+  "target": "special-bonds"
+ },
+ {
+  "id": "u-cletus",
+  "name": "Cletus",
+  "category": "side",
+  "detail": "Target Practice opens, which leads to hunting.",
+  "target": "target-practice"
+ },
+ {
+  "id": "u-grass",
+  "name": "Barry, for Franklin and Trevor",
+  "category": "side",
+  "detail": "Grass Roots opens for both.",
+  "target": "grass-roots-franklin"
+ },
+ {
+  "id": "u-partnership",
+  "name": "Beverly's next job",
+  "category": "side",
+  "detail": "The Partnership opens if The Sex Tape is done.",
+  "target": "paparazzo-the-partnership"
+ },
+ {
+  "id": "u-dom",
+  "name": "Dom Beasley",
+  "category": "side",
+  "detail": "Risk Assessment opens, which leads to parachuting.",
+  "target": "risk-assessment"
+ },
+ {
+  "id": "u-minutemen",
+  "name": "The Civil Border Patrol",
+  "category": "side",
+  "detail": "A three-part chain for Trevor.",
+  "target": "the-civil-border-patrol"
+ },
+ {
+  "id": "u-demons-f",
+  "name": "Franklin's race with Mary-Ann",
+  "category": "side",
+  "detail": "Needed for 100%.",
+  "target": "exercising-demons-franklin"
+ },
+ {
+  "id": "u-demons-t",
+  "name": "Trevor's race with Mary-Ann",
+  "category": "side",
+  "detail": "Optional.",
+  "target": "exercising-demons-trevor"
+ },
+ {
+  "id": "u-josh",
+  "name": "Josh Bernstein",
+  "category": "side",
+  "detail": "A four-part chain for Trevor.",
+  "target": "extra-commission"
+ },
+ {
+  "id": "u-parenting",
+  "name": "Parenting 101",
+  "category": "side",
+  "detail": "Jimmy phones Michael some time later.",
+  "target": "parenting-101"
+ },
+ {
+  "id": "u-mrs-philips",
+  "name": "Mrs. Philips",
+  "category": "side",
+  "detail": "A two-part chain for Trevor.",
+  "target": "mrs-philips"
+ },
+ {
+  "id": "u-ending",
+  "name": "The final choice",
+  "category": "heist",
+  "detail": "Franklin chooses how the story ends.",
+  "target": "the-third-way"
+ },
+ {
+  "id": "u-heist-jewel",
+  "name": "The Jewel Store Job",
+  "category": "heist",
+  "detail": "Choose Loud or Smart, then do that approach's preparation."
+ },
+ {
+  "id": "u-heist-merry",
+  "name": "The Merryweather Heist",
+  "category": "heist",
+  "detail": "Scouting the Port opens.",
+  "target": "scouting-the-port"
+ },
+ {
+  "id": "u-heist-blitz",
+  "name": "Blitz Play preparation",
+  "category": "heist",
+  "detail": "Four purchases and thefts plus a getaway car, in any order."
+ },
+ {
+  "id": "u-heist-paleto",
+  "name": "The Paleto Score",
+  "category": "heist",
+  "detail": "Two preparation missions open.",
+  "target": "military-hardware"
+ },
+ {
+  "id": "u-heist-bureau",
+  "name": "The Bureau Raid",
+  "category": "heist",
+  "detail": "Choose Fire Crew or Roof Entry."
+ },
+ {
+  "id": "u-heist-big",
+  "name": "The Big Score",
+  "category": "heist",
+  "detail": "Choose Subtle or Obvious."
+ }
+]

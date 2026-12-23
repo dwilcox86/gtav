@@ -1,0 +1,1401 @@
+{
+ "note": "The game does not publish its exact weighting, and the sources disagree. The result is always an estimate.",
+ "weightings": [
+  {
+   "id": "gtabase",
+   "name": "GTA Base weights (55/10/10/5/20)",
+   "weights": {
+    "story": 55,
+    "strangers": 10,
+    "hobbies": 10,
+    "events": 5,
+    "misc": 20
+   },
+   "sources": [
+    {
+     "source": "gtabase-100"
+    }
+   ]
+  },
+  {
+   "id": "powerpyx",
+   "name": "PowerPyx weights (50/10/10/15/15)",
+   "weights": {
+    "story": 50,
+    "strangers": 10,
+    "hobbies": 10,
+    "events": 15,
+    "misc": 15
+   },
+   "sources": [
+    {
+     "source": "powerpyx-100"
+    }
+   ]
+  }
+ ],
+ "categories": [
+  {
+   "id": "story",
+   "name": "Main story",
+   "target": 69,
+   "requirements": [
+    {
+     "id": "story-prologue",
+     "name": "Prologue",
+     "requirement": {
+      "type": "mission",
+      "id": "prologue"
+     }
+    },
+    {
+     "id": "story-franklin-and-lamar",
+     "name": "Franklin and Lamar",
+     "requirement": {
+      "type": "mission",
+      "id": "franklin-and-lamar"
+     }
+    },
+    {
+     "id": "story-repossession",
+     "name": "Repossession",
+     "requirement": {
+      "type": "mission",
+      "id": "repossession"
+     }
+    },
+    {
+     "id": "story-complications",
+     "name": "Complications",
+     "requirement": {
+      "type": "mission",
+      "id": "complications"
+     }
+    },
+    {
+     "id": "story-chop",
+     "name": "Chop",
+     "requirement": {
+      "type": "mission",
+      "id": "chop"
+     }
+    },
+    {
+     "id": "story-father-son",
+     "name": "Father/Son",
+     "requirement": {
+      "type": "mission",
+      "id": "father-son"
+     }
+    },
+    {
+     "id": "story-marriage-counseling",
+     "name": "Marriage Counseling",
+     "requirement": {
+      "type": "mission",
+      "id": "marriage-counseling"
+     }
+    },
+    {
+     "id": "story-daddys-little-girl",
+     "name": "Daddy's Little Girl",
+     "requirement": {
+      "type": "mission",
+      "id": "daddys-little-girl"
+     }
+    },
+    {
+     "id": "story-friend-request",
+     "name": "Friend Request",
+     "requirement": {
+      "type": "mission",
+      "id": "friend-request"
+     }
+    },
+    {
+     "id": "story-the-long-stretch",
+     "name": "The Long Stretch",
+     "requirement": {
+      "type": "mission",
+      "id": "the-long-stretch"
+     }
+    },
+    {
+     "id": "story-casing-the-jewel-store",
+     "name": "Casing the Jewel Store",
+     "requirement": {
+      "type": "mission",
+      "id": "casing-the-jewel-store"
+     }
+    },
+    {
+     "id": "story-jewel-prep",
+     "name": "Jewel Store preparation",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "carbine-rifles"
+       },
+       {
+        "type": "all",
+        "of": [
+         {
+          "type": "mission",
+          "id": "bugstars-equipment"
+         },
+         {
+          "type": "mission",
+          "id": "bz-gas-grenades"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "story-jewel",
+     "name": "The Jewel Store Job",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "the-jewel-store-job-loud"
+       },
+       {
+        "type": "mission",
+        "id": "the-jewel-store-job-smart"
+       }
+      ]
+     }
+    },
+    {
+     "id": "story-mr-philips",
+     "name": "Mr. Philips",
+     "requirement": {
+      "type": "mission",
+      "id": "mr-philips"
+     }
+    },
+    {
+     "id": "story-trevor-philips-industries",
+     "name": "Trevor Philips Industries",
+     "requirement": {
+      "type": "mission",
+      "id": "trevor-philips-industries"
+     }
+    },
+    {
+     "id": "story-nervous-ron",
+     "name": "Nervous Ron",
+     "requirement": {
+      "type": "mission",
+      "id": "nervous-ron"
+     }
+    },
+    {
+     "id": "story-crystal-maze",
+     "name": "Crystal Maze",
+     "requirement": {
+      "type": "mission",
+      "id": "crystal-maze"
+     }
+    },
+    {
+     "id": "story-friends-reunited",
+     "name": "Friends Reunited",
+     "requirement": {
+      "type": "mission",
+      "id": "friends-reunited"
+     }
+    },
+    {
+     "id": "story-fame-or-shame",
+     "name": "Fame or Shame",
+     "requirement": {
+      "type": "mission",
+      "id": "fame-or-shame"
+     }
+    },
+    {
+     "id": "story-dead-man-walking",
+     "name": "Dead Man Walking",
+     "requirement": {
+      "type": "mission",
+      "id": "dead-man-walking"
+     }
+    },
+    {
+     "id": "story-threes-company",
+     "name": "Three's Company",
+     "requirement": {
+      "type": "mission",
+      "id": "threes-company"
+     }
+    },
+    {
+     "id": "story-by-the-book",
+     "name": "By the Book",
+     "requirement": {
+      "type": "mission",
+      "id": "by-the-book"
+     }
+    },
+    {
+     "id": "story-hood-safari",
+     "name": "Hood Safari",
+     "requirement": {
+      "type": "mission",
+      "id": "hood-safari"
+     }
+    },
+    {
+     "id": "story-did-somebody-say-yoga",
+     "name": "Did Somebody Say Yoga?",
+     "requirement": {
+      "type": "mission",
+      "id": "did-somebody-say-yoga"
+     }
+    },
+    {
+     "id": "story-scouting-the-port",
+     "name": "Scouting the Port",
+     "requirement": {
+      "type": "mission",
+      "id": "scouting-the-port"
+     }
+    },
+    {
+     "id": "story-minisub",
+     "name": "Minisub",
+     "requirement": {
+      "type": "mission",
+      "id": "minisub"
+     }
+    },
+    {
+     "id": "story-merryweather",
+     "name": "The Merryweather Heist",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "the-merryweather-heist-freighter"
+       },
+       {
+        "type": "mission",
+        "id": "the-merryweather-heist-offshore"
+       }
+      ]
+     }
+    },
+    {
+     "id": "story-boiler-suits",
+     "name": "Boiler Suits",
+     "requirement": {
+      "type": "mission",
+      "id": "boiler-suits"
+     }
+    },
+    {
+     "id": "story-trash-truck",
+     "name": "Trash Truck",
+     "requirement": {
+      "type": "mission",
+      "id": "trash-truck"
+     }
+    },
+    {
+     "id": "story-masks",
+     "name": "Masks",
+     "requirement": {
+      "type": "mission",
+      "id": "masks"
+     }
+    },
+    {
+     "id": "story-tow-truck",
+     "name": "Tow Truck",
+     "requirement": {
+      "type": "mission",
+      "id": "tow-truck"
+     }
+    },
+    {
+     "id": "story-blitz-getaway",
+     "name": "Getaway Vehicle (Blitz Play)",
+     "requirement": {
+      "type": "mission",
+      "id": "blitz-getaway"
+     }
+    },
+    {
+     "id": "story-the-hotel-assassination",
+     "name": "The Hotel Assassination",
+     "requirement": {
+      "type": "mission",
+      "id": "the-hotel-assassination"
+     }
+    },
+    {
+     "id": "story-blitz-play",
+     "name": "Blitz Play",
+     "requirement": {
+      "type": "mission",
+      "id": "blitz-play"
+     }
+    },
+    {
+     "id": "story-i-fought-the-law",
+     "name": "I Fought the Law...",
+     "requirement": {
+      "type": "mission",
+      "id": "i-fought-the-law"
+     }
+    },
+    {
+     "id": "story-the-multi-target-assassination",
+     "name": "The Multi Target Assassination",
+     "requirement": {
+      "type": "mission",
+      "id": "the-multi-target-assassination"
+     }
+    },
+    {
+     "id": "story-the-vice-assassination",
+     "name": "The Vice Assassination",
+     "requirement": {
+      "type": "mission",
+      "id": "the-vice-assassination"
+     }
+    },
+    {
+     "id": "story-the-bus-assassination",
+     "name": "The Bus Assassination",
+     "requirement": {
+      "type": "mission",
+      "id": "the-bus-assassination"
+     }
+    },
+    {
+     "id": "story-the-construction-assassination",
+     "name": "The Construction Assassination",
+     "requirement": {
+      "type": "mission",
+      "id": "the-construction-assassination"
+     }
+    },
+    {
+     "id": "story-eye-in-the-sky",
+     "name": "Eye in the Sky",
+     "requirement": {
+      "type": "mission",
+      "id": "eye-in-the-sky"
+     }
+    },
+    {
+     "id": "story-mr-richards",
+     "name": "Mr. Richards",
+     "requirement": {
+      "type": "mission",
+      "id": "mr-richards"
+     }
+    },
+    {
+     "id": "story-caida-libre",
+     "name": "Caida Libre",
+     "requirement": {
+      "type": "mission",
+      "id": "caida-libre"
+     }
+    },
+    {
+     "id": "story-deep-inside",
+     "name": "Deep Inside",
+     "requirement": {
+      "type": "mission",
+      "id": "deep-inside"
+     }
+    },
+    {
+     "id": "story-minor-turbulence",
+     "name": "Minor Turbulence",
+     "requirement": {
+      "type": "mission",
+      "id": "minor-turbulence"
+     }
+    },
+    {
+     "id": "story-paleto-score-setup",
+     "name": "Paleto Score Setup",
+     "requirement": {
+      "type": "mission",
+      "id": "paleto-score-setup"
+     }
+    },
+    {
+     "id": "story-predator",
+     "name": "Predator",
+     "requirement": {
+      "type": "mission",
+      "id": "predator"
+     }
+    },
+    {
+     "id": "story-military-hardware",
+     "name": "Military Hardware",
+     "requirement": {
+      "type": "mission",
+      "id": "military-hardware"
+     }
+    },
+    {
+     "id": "story-the-paleto-score",
+     "name": "The Paleto Score",
+     "requirement": {
+      "type": "mission",
+      "id": "the-paleto-score"
+     }
+    },
+    {
+     "id": "story-derailed",
+     "name": "Derailed",
+     "requirement": {
+      "type": "mission",
+      "id": "derailed"
+     }
+    },
+    {
+     "id": "story-monkey-business",
+     "name": "Monkey Business",
+     "requirement": {
+      "type": "mission",
+      "id": "monkey-business"
+     }
+    },
+    {
+     "id": "story-hang-ten",
+     "name": "Hang Ten",
+     "requirement": {
+      "type": "mission",
+      "id": "hang-ten"
+     }
+    },
+    {
+     "id": "story-surveying-the-score",
+     "name": "Surveying the Score",
+     "requirement": {
+      "type": "mission",
+      "id": "surveying-the-score"
+     }
+    },
+    {
+     "id": "story-bury-the-hatchet",
+     "name": "Bury the Hatchet",
+     "requirement": {
+      "type": "mission",
+      "id": "bury-the-hatchet"
+     }
+    },
+    {
+     "id": "story-pack-man",
+     "name": "Pack Man",
+     "requirement": {
+      "type": "mission",
+      "id": "pack-man"
+     }
+    },
+    {
+     "id": "story-fresh-meat",
+     "name": "Fresh Meat",
+     "requirement": {
+      "type": "mission",
+      "id": "fresh-meat"
+     }
+    },
+    {
+     "id": "story-the-ballad-of-rocco",
+     "name": "The Ballad of Rocco",
+     "requirement": {
+      "type": "mission",
+      "id": "the-ballad-of-rocco"
+     }
+    },
+    {
+     "id": "story-cleaning-out-the-bureau",
+     "name": "Cleaning out the Bureau",
+     "requirement": {
+      "type": "mission",
+      "id": "cleaning-out-the-bureau"
+     }
+    },
+    {
+     "id": "story-architects-plans",
+     "name": "Architect's Plans",
+     "requirement": {
+      "type": "mission",
+      "id": "architects-plans"
+     }
+    },
+    {
+     "id": "story-bureau",
+     "name": "The Bureau Raid",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "the-bureau-raid-fire"
+       },
+       {
+        "type": "mission",
+        "id": "the-bureau-raid-roof"
+       }
+      ]
+     }
+    },
+    {
+     "id": "story-the-wrap-up",
+     "name": "The Wrap Up",
+     "requirement": {
+      "type": "mission",
+      "id": "the-wrap-up"
+     }
+    },
+    {
+     "id": "story-reuniting-the-family",
+     "name": "Reuniting the Family",
+     "requirement": {
+      "type": "mission",
+      "id": "reuniting-the-family"
+     }
+    },
+    {
+     "id": "story-legal-trouble",
+     "name": "Legal Trouble",
+     "requirement": {
+      "type": "mission",
+      "id": "legal-trouble"
+     }
+    },
+    {
+     "id": "story-lamar-down",
+     "name": "Lamar Down",
+     "requirement": {
+      "type": "mission",
+      "id": "lamar-down"
+     }
+    },
+    {
+     "id": "story-meltdown",
+     "name": "Meltdown",
+     "requirement": {
+      "type": "mission",
+      "id": "meltdown"
+     }
+    },
+    {
+     "id": "story-planning-the-big-score",
+     "name": "Planning the Big Score",
+     "requirement": {
+      "type": "mission",
+      "id": "planning-the-big-score"
+     }
+    },
+    {
+     "id": "story-big-prep-1",
+     "name": "Big Score preparation, part 1",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "stingers"
+       },
+       {
+        "type": "mission",
+        "id": "driller"
+       }
+      ]
+     }
+    },
+    {
+     "id": "story-big-prep-2",
+     "name": "Big Score preparation, part 2",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "sidetracked"
+       },
+       {
+        "type": "all",
+        "of": [
+         {
+          "type": "mission",
+          "id": "gauntlet-pillbox-hill"
+         },
+         {
+          "type": "mission",
+          "id": "gauntlet-rockford-hills"
+         },
+         {
+          "type": "mission",
+          "id": "gauntlet-mission-row"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "id": "story-big",
+     "name": "The Big Score",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "the-big-score-subtle"
+       },
+       {
+        "type": "mission",
+        "id": "the-big-score-obvious"
+       }
+      ]
+     }
+    },
+    {
+     "id": "story-ending",
+     "name": "Any ending",
+     "requirement": {
+      "type": "any",
+      "of": [
+       {
+        "type": "mission",
+        "id": "something-sensible"
+       },
+       {
+        "type": "mission",
+        "id": "the-times-come"
+       },
+       {
+        "type": "mission",
+        "id": "the-third-way"
+       }
+      ]
+     }
+    }
+   ],
+   "sources": [
+    {
+     "source": "powerpyx-gold"
+    },
+    {
+     "source": "powerpyx-100"
+    },
+    {
+     "source": "gtabase-100"
+    }
+   ]
+  },
+  {
+   "id": "strangers",
+   "name": "Strangers & Freaks",
+   "target": 20,
+   "requirements": [
+    {
+     "id": "sf-pulling-favors",
+     "name": "Pulling Favors",
+     "requirement": {
+      "type": "mission",
+      "id": "pulling-favors"
+     }
+    },
+    {
+     "id": "sf-pulling-another-favor",
+     "name": "Pulling Another Favor",
+     "requirement": {
+      "type": "mission",
+      "id": "pulling-another-favor"
+     }
+    },
+    {
+     "id": "sf-pulling-favors-again",
+     "name": "Pulling Favors Again",
+     "requirement": {
+      "type": "mission",
+      "id": "pulling-favors-again"
+     }
+    },
+    {
+     "id": "sf-still-pulling-favors",
+     "name": "Still Pulling Favors",
+     "requirement": {
+      "type": "mission",
+      "id": "still-pulling-favors"
+     }
+    },
+    {
+     "id": "sf-pulling-one-last-favor",
+     "name": "Pulling One Last Favor",
+     "requirement": {
+      "type": "mission",
+      "id": "pulling-one-last-favor"
+     }
+    },
+    {
+     "id": "sf-paparazzo",
+     "name": "Paparazzo",
+     "requirement": {
+      "type": "mission",
+      "id": "paparazzo"
+     }
+    },
+    {
+     "id": "sf-paparazzo-the-sex-tape",
+     "name": "Paparazzo - The Sex Tape",
+     "requirement": {
+      "type": "mission",
+      "id": "paparazzo-the-sex-tape"
+     }
+    },
+    {
+     "id": "sf-paparazzo-the-meltdown",
+     "name": "Paparazzo - The Meltdown",
+     "requirement": {
+      "type": "mission",
+      "id": "paparazzo-the-meltdown"
+     }
+    },
+    {
+     "id": "sf-paparazzo-the-highness",
+     "name": "Paparazzo - The Highness",
+     "requirement": {
+      "type": "mission",
+      "id": "paparazzo-the-highness"
+     }
+    },
+    {
+     "id": "sf-paparazzo-reality-check",
+     "name": "Paparazzo - Reality Check",
+     "requirement": {
+      "type": "mission",
+      "id": "paparazzo-reality-check"
+     }
+    },
+    {
+     "id": "sf-shift-work",
+     "name": "Shift Work",
+     "requirement": {
+      "type": "mission",
+      "id": "shift-work"
+     }
+    },
+    {
+     "id": "sf-grass-roots-the-pickup",
+     "name": "Grass Roots - The Pickup",
+     "requirement": {
+      "type": "mission",
+      "id": "grass-roots-the-pickup"
+     }
+    },
+    {
+     "id": "sf-grass-roots-the-drag",
+     "name": "Grass Roots - The Drag",
+     "requirement": {
+      "type": "mission",
+      "id": "grass-roots-the-drag"
+     }
+    },
+    {
+     "id": "sf-exercising-demons-franklin",
+     "name": "Exercising Demons - Franklin",
+     "requirement": {
+      "type": "mission",
+      "id": "exercising-demons-franklin"
+     }
+    },
+    {
+     "id": "sf-risk-assessment",
+     "name": "Risk Assessment",
+     "requirement": {
+      "type": "mission",
+      "id": "risk-assessment"
+     }
+    },
+    {
+     "id": "sf-liquidity-risk",
+     "name": "Liquidity Risk",
+     "requirement": {
+      "type": "mission",
+      "id": "liquidity-risk"
+     }
+    },
+    {
+     "id": "sf-targeted-risk",
+     "name": "Targeted Risk",
+     "requirement": {
+      "type": "mission",
+      "id": "targeted-risk"
+     }
+    },
+    {
+     "id": "sf-uncalculated-risk",
+     "name": "Uncalculated Risk",
+     "requirement": {
+      "type": "mission",
+      "id": "uncalculated-risk"
+     }
+    },
+    {
+     "id": "sf-the-final-frontier",
+     "name": "The Final Frontier",
+     "requirement": {
+      "type": "mission",
+      "id": "the-final-frontier"
+     }
+    },
+    {
+     "id": "sf-a-starlet-in-vinewood",
+     "name": "A Starlet in Vinewood",
+     "requirement": {
+      "type": "mission",
+      "id": "a-starlet-in-vinewood"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "source": "powerpyx-100"
+    },
+    {
+     "source": "fandom-100"
+    }
+   ]
+  },
+  {
+   "id": "hobbies",
+   "name": "Hobbies and pastimes",
+   "target": 42,
+   "requirements": [
+    {
+     "id": "hob-sr-handguns",
+     "name": "Handguns",
+     "requirement": {
+      "type": "mission",
+      "id": "sr-handguns"
+     }
+    },
+    {
+     "id": "hob-sr-submachine-guns",
+     "name": "Submachine Guns",
+     "requirement": {
+      "type": "mission",
+      "id": "sr-submachine-guns"
+     }
+    },
+    {
+     "id": "hob-sr-assault-rifles",
+     "name": "Assault Rifles",
+     "requirement": {
+      "type": "mission",
+      "id": "sr-assault-rifles"
+     }
+    },
+    {
+     "id": "hob-sr-shotguns",
+     "name": "Shotguns",
+     "requirement": {
+      "type": "mission",
+      "id": "sr-shotguns"
+     }
+    },
+    {
+     "id": "hob-sr-light-machine-guns",
+     "name": "Light Machine Guns",
+     "requirement": {
+      "type": "mission",
+      "id": "sr-light-machine-guns"
+     }
+    },
+    {
+     "id": "hob-sr-heavy",
+     "name": "Heavy",
+     "requirement": {
+      "type": "mission",
+      "id": "sr-heavy"
+     }
+    },
+    {
+     "id": "hob-st-south-los-santos",
+     "name": "South Los Santos",
+     "requirement": {
+      "type": "mission",
+      "id": "st-south-los-santos"
+     }
+    },
+    {
+     "id": "hob-st-city-circuit",
+     "name": "City Circuit",
+     "requirement": {
+      "type": "mission",
+      "id": "st-city-circuit"
+     }
+    },
+    {
+     "id": "hob-st-airport",
+     "name": "Airport",
+     "requirement": {
+      "type": "mission",
+      "id": "st-airport"
+     }
+    },
+    {
+     "id": "hob-st-freeway",
+     "name": "Freeway",
+     "requirement": {
+      "type": "mission",
+      "id": "st-freeway"
+     }
+    },
+    {
+     "id": "hob-st-vespucci-canals",
+     "name": "Vespucci Canals",
+     "requirement": {
+      "type": "mission",
+      "id": "st-vespucci-canals"
+     }
+    },
+    {
+     "id": "hob-or-canyon-cliffs",
+     "name": "Canyon Cliffs",
+     "requirement": {
+      "type": "mission",
+      "id": "or-canyon-cliffs"
+     }
+    },
+    {
+     "id": "hob-or-ridge-run",
+     "name": "Ridge Run",
+     "requirement": {
+      "type": "mission",
+      "id": "or-ridge-run"
+     }
+    },
+    {
+     "id": "hob-or-mineward-spiral",
+     "name": "Mineward Spiral",
+     "requirement": {
+      "type": "mission",
+      "id": "or-mineward-spiral"
+     }
+    },
+    {
+     "id": "hob-or-valley-trail",
+     "name": "Valley Trail",
+     "requirement": {
+      "type": "mission",
+      "id": "or-valley-trail"
+     }
+    },
+    {
+     "id": "hob-or-lakeside-splash",
+     "name": "Lakeside Splash",
+     "requirement": {
+      "type": "mission",
+      "id": "or-lakeside-splash"
+     }
+    },
+    {
+     "id": "hob-or-eco-friendly",
+     "name": "Eco Friendly",
+     "requirement": {
+      "type": "mission",
+      "id": "or-eco-friendly"
+     }
+    },
+    {
+     "id": "hob-se-los-santos-port",
+     "name": "Los Santos Port",
+     "requirement": {
+      "type": "mission",
+      "id": "se-los-santos-port"
+     }
+    },
+    {
+     "id": "hob-se-power-station",
+     "name": "Power Station",
+     "requirement": {
+      "type": "mission",
+      "id": "se-power-station"
+     }
+    },
+    {
+     "id": "hob-se-el-gordo",
+     "name": "El Gordo",
+     "requirement": {
+      "type": "mission",
+      "id": "se-el-gordo"
+     }
+    },
+    {
+     "id": "hob-se-lago-zancudo",
+     "name": "Lago Zancudo",
+     "requirement": {
+      "type": "mission",
+      "id": "se-lago-zancudo"
+     }
+    },
+    {
+     "id": "hob-tr-vespucci-beach",
+     "name": "Vespucci Beach",
+     "requirement": {
+      "type": "mission",
+      "id": "tr-vespucci-beach"
+     }
+    },
+    {
+     "id": "hob-tr-alamo-sea",
+     "name": "Alamo Sea",
+     "requirement": {
+      "type": "mission",
+      "id": "tr-alamo-sea"
+     }
+    },
+    {
+     "id": "hob-tr-coyote-cross-country",
+     "name": "Coyote Cross Country",
+     "requirement": {
+      "type": "mission",
+      "id": "tr-coyote-cross-country"
+     }
+    },
+    {
+     "id": "hob-fs-training-take-off",
+     "name": "Training Take Off",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-training-take-off"
+     }
+    },
+    {
+     "id": "hob-fs-runway-landing",
+     "name": "Runway Landing",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-runway-landing"
+     }
+    },
+    {
+     "id": "hob-fs-inverted-flight",
+     "name": "Inverted Flight",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-inverted-flight"
+     }
+    },
+    {
+     "id": "hob-fs-knife-flight",
+     "name": "Knife Flight",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-knife-flight"
+     }
+    },
+    {
+     "id": "hob-fs-flat-hatting",
+     "name": "Flat Hatting",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-flat-hatting"
+     }
+    },
+    {
+     "id": "hob-fs-touch-down",
+     "name": "Touch Down",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-touch-down"
+     }
+    },
+    {
+     "id": "hob-fs-loop-the-loop",
+     "name": "Loop the Loop",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-loop-the-loop"
+     }
+    },
+    {
+     "id": "hob-fs-helicopter-course",
+     "name": "Helicopter Course",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-helicopter-course"
+     }
+    },
+    {
+     "id": "hob-fs-helicopter-speed-run",
+     "name": "Helicopter Speed Run",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-helicopter-speed-run"
+     }
+    },
+    {
+     "id": "hob-fs-skydiving",
+     "name": "Skydiving",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-skydiving"
+     }
+    },
+    {
+     "id": "hob-fs-drop-zone",
+     "name": "Drop Zone",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-drop-zone"
+     }
+    },
+    {
+     "id": "hob-fs-earn-your-wings",
+     "name": "Earn Your Wings",
+     "requirement": {
+      "type": "mission",
+      "id": "fs-earn-your-wings"
+     }
+    },
+    {
+     "id": "hob-golf",
+     "name": "Golf",
+     "requirement": {
+      "type": "mission",
+      "id": "golf"
+     }
+    },
+    {
+     "id": "hob-tennis",
+     "name": "Tennis",
+     "requirement": {
+      "type": "mission",
+      "id": "tennis"
+     }
+    },
+    {
+     "id": "hob-darts",
+     "name": "Darts",
+     "requirement": {
+      "type": "mission",
+      "id": "darts"
+     }
+    },
+    {
+     "id": "hob-private-dance",
+     "name": "Strip club dance",
+     "requirement": {
+      "type": "mission",
+      "id": "private-dance"
+     }
+    },
+    {
+     "id": "hob-pj-heli",
+     "name": "Helicopter jumps (7)",
+     "requirement": {
+      "type": "mission",
+      "id": "pj-heli"
+     }
+    },
+    {
+     "id": "hob-pj-base",
+     "name": "BASE jumps (6)",
+     "requirement": {
+      "type": "mission",
+      "id": "pj-base"
+     }
+    }
+   ],
+   "sources": [
+    {
+     "source": "gtabase-hobbies"
+    },
+    {
+     "source": "sportskeeda-hobbies"
+    },
+    {
+     "source": "fandom-100"
+    }
+   ]
+  },
+  {
+   "id": "events",
+   "name": "Random events",
+   "target": 14,
+   "countOf": "random-event",
+   "sources": [
+    {
+     "source": "gtabase-100"
+    },
+    {
+     "source": "powerpyx-100"
+    },
+    {
+     "source": "gtawiki-events-2"
+    }
+   ]
+  },
+  {
+   "id": "misc",
+   "name": "Miscellaneous",
+   "target": 16,
+   "requirements": [
+    {
+     "id": "misc-properties",
+     "name": "Buy any 5 businesses",
+     "requirement": {
+      "type": "propertyCount",
+      "min": 5
+     }
+    },
+    {
+     "id": "misc-m-store",
+     "name": "Hold up a store",
+     "requirement": {
+      "type": "mission",
+      "id": "m-store"
+     }
+    },
+    {
+     "id": "misc-m-cinema",
+     "name": "Visit the cinema",
+     "requirement": {
+      "type": "mission",
+      "id": "m-cinema"
+     }
+    },
+    {
+     "id": "misc-m-vehicle-web",
+     "name": "Buy a vehicle from a website",
+     "requirement": {
+      "type": "mission",
+      "id": "m-vehicle-web"
+     }
+    },
+    {
+     "id": "misc-m-chop",
+     "name": "Walk Chop and play fetch",
+     "requirement": {
+      "type": "mission",
+      "id": "m-chop"
+     }
+    },
+    {
+     "id": "misc-m-prostitute",
+     "name": "Pick up a prostitute",
+     "requirement": {
+      "type": "mission",
+      "id": "m-prostitute"
+     }
+    },
+    {
+     "id": "misc-m-booty-call",
+     "name": "Complete a booty call",
+     "requirement": {
+      "type": "mission",
+      "id": "m-booty-call"
+     }
+    },
+    {
+     "id": "misc-m-friend-cinema",
+     "name": "Friend activity: cinema",
+     "requirement": {
+      "type": "mission",
+      "id": "m-friend-cinema"
+     }
+    },
+    {
+     "id": "misc-m-friend-bar",
+     "name": "Friend activity: bar",
+     "requirement": {
+      "type": "mission",
+      "id": "m-friend-bar"
+     }
+    },
+    {
+     "id": "misc-m-friend-strip",
+     "name": "Friend activity: strip club",
+     "requirement": {
+      "type": "mission",
+      "id": "m-friend-strip"
+     }
+    },
+    {
+     "id": "misc-m-friend-darts",
+     "name": "Friend activity: darts",
+     "requirement": {
+      "type": "mission",
+      "id": "m-friend-darts"
+     }
+    },
+    {
+     "id": "misc-c-spaceship-parts",
+     "name": "Spaceship Parts (50)",
+     "requirement": {
+      "type": "collectible",
+      "id": "c-spaceship-parts",
+      "min": 50
+     }
+    },
+    {
+     "id": "misc-c-letter-scraps",
+     "name": "Letter Scraps (50)",
+     "requirement": {
+      "type": "collectible",
+      "id": "c-letter-scraps",
+      "min": 50
+     }
+    },
+    {
+     "id": "misc-c-stunt-jumps",
+     "name": "Unique Stunt Jumps (25)",
+     "requirement": {
+      "type": "collectible",
+      "id": "c-stunt-jumps",
+      "min": 25
+     }
+    },
+    {
+     "id": "misc-c-under-bridges",
+     "name": "Under the Bridge (25)",
+     "requirement": {
+      "type": "collectible",
+      "id": "c-under-bridges",
+      "min": 25
+     }
+    },
+    {
+     "id": "misc-c-knife-flights",
+     "name": "Knife Flights (8)",
+     "requirement": {
+      "type": "collectible",
+      "id": "c-knife-flights",
+      "min": 8
+     }
+    }
+   ],
+   "sources": [
+    {
+     "source": "gtabase-100"
+    },
+    {
+     "source": "fandom-100"
+    }
+   ]
+  }
+ ]
+}
